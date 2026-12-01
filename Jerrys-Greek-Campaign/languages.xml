@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	
+	
+	
+	<!-- standard -->
+	<!--
+	<element name="Common" type="Language" source="Player’s Handbook" id="ID_LANGUAGE_COMMON">
+		<supports>Standard</supports>
+		<description>
+			<p>Typically spoken by humans.</p>
+		</description>
+		<setters>
+			<set name="standard">true</set>
+			<set name="speakers">Humans</set>
+			<set name="script">Common</set>
+		</setters>
+	</element>
+	-->
+
+	<!-- exotic -->
+	<!--
+	<element name="Abyssal" type="Language" source="Player’s Handbook" id="ID_LANGUAGE_ABYSSAL">
+		<supports>Exotic</supports>
+		<description>
+			<p>Typically spoken by demons.</p>
+		</description>
+		<setters>
+			<set name="exotic">true</set>
+			<set name="speakers">Demons</set>
+			<set name="script">Infernal</set>
+		</setters>
+	</element>
+	<element name="Deep Speech" type="Language" source="Player’s Handbook" id="ID_LANGUAGE_DEEP_SPEECH">
+		<supports>Exotic</supports>
+		<description>
+			<p>Typically spoken by mind flayers and beholders.</p>
+		</description>
+		<setters>
+			<set name="exotic">true</set>
+			<set name="speakers">Mind flayers, beholders</set>
+			<set name="script">—</set>
+		</setters>
+	</element>
+	-->
+
+	<!-- secret -->
+	<element name="Wive's Tale" type="Language" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_LANGUAGE_WIVES_TALE">
+		<supports>Secret</supports>
+		<description>
+			<p>This is the ability to tune into a wide network of other Alacrians across the entirety of Eden. Your big copper inlayed ears allow you to listen to a wide network of information, and a copper tattoo on the tongue allows the ability to broadcast speech directly and silently to this feed of information.</p>
+		</description>
+		<setters>
+			<set name="secret">true</set>
+			<set name="speakers">Female Morphic Alacrians</set>
+		</setters>
+	</element>
+	
+	<!--
+	<element name="Druidic" type="Language" source="Player’s Handbook" id="ID_LANGUAGE_DRUIDIC">
+		<supports>Secret</supports>
+		<description>
+			<p>The secret language of druids. You can speak the language and use it to leave hidden messages. You and others who know this language automatically spot such a message. Others spot the message’s presence with a successful DC 15 Wisdom (Perception) check but can’t decipher it without magic.</p>
+		</description>
+		<setters>
+			<set name="secret">true</set>
+			<set name="speakers">Druids</set>
+		</setters>
+	</element>  
+	<element name="Thieves’ Cant" type="Language" source="Player’s Handbook" id="ID_WOTC_PHB_LANGUAGE_THIEVES_CANT">
+		<supports>Secret</supports>
+		<description>
+			<p>A secret mix of dialect, jargon, and code that allows you to hide messages in seemingly normal conversation. Only another creature that knows thieves’ cant understands such messages. It takes four times longer to convey such a message than it does to speak the same idea plainly.</p>
+		</description>
+		<setters>
+			<set name="secret">true</set>
+			<set name="speakers">Rogues</set>
+		</setters>
+	</element>
+	-->
+
+
+</elements>

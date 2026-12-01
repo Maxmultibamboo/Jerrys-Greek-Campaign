@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<element name="Jerry's Greek Campaign" type="Source" source="Jerry" id="ID_KWJ_JERRY_GREEK_CAMPAIGN">
+		<description>
+			<![CDATA[
+			<p><strong>In the land of Eden, where Gods and their patrons live side by side, everything is serene. Each and every God loves their followers with an unbeatable passion, seeing them as their children. And they, are the perfect parent.
+			"A mother's love is beaten only by the love of their God"</strong></p>
+			<p>The God's mentor them, raise them in communities, and live happily alongside their patrons.</p>
+			<p>At the time of the start of the game, All of you will be young adults, finishing up your general education and moving on to either specialized education according to your god, or according to whatever path you find the most interesting. </p>
+			<p>(i.e. you would like to be a winemaker so you go learn how to do that, or you choose to be a musician or some shit)</p>
+			]]>
+		</description>
+		<setters>
+			<set name="abbreviation">JGC</set>
+			<set name="url">https://roll20.net/</set>
+			<set name="image">https://m.media-amazon.com/images/I/B1pppR4gVKL._CLa%7C2140%2C2000%7C91AhZMSG%2BvL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX466_.png</set>
+			<set name="author" abbreviation="JB" url="https://steamcommunity.com/profiles/76561198104346985/">Jerry Bort</set>
+			<set name="official">false</set>
+			<set name="core">false</set>
+			<set name="release">20261130</set>
+		</setters>
+	</element>
+
+</elements>
