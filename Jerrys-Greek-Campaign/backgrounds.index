@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>backgrounds</name>
+		<update version="0.352.001">
+			<file name="backgrounds.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds.index" />
+		</update>
+	</info>
+	<files>
+		<file name="background-banthian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-banthian.xml" />
+	</files>
+</index>

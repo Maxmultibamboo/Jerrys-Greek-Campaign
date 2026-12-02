@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>races</name>
+		<update version="0.352.001">
+			<file name="races.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races.index" />
+		</update>
+	</info>
+	<files>
+		<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
+	</files>
+</index>

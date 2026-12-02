@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<element name="Edonian" type="Race" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_RACE_GOD">
+		<description>
+			<p>In the land of Eden, where God's and their patrons live side by side, everything is serene. Each and every God love's their followers with an unbeatable passion, seeing them as their children. And they, are the perfect parent. "A mother's love is beaten only by the love of their God"</p>
+			<p>The Gods mentor them, raise them in communities, and live happily alongside their patrons.</p>
+			<h4>Gods</h4>
+			<!--Could've been descrip't under divine lineage section, however this keeps code more linear and clean-->
+			<p>Different Gods are as listed. You can be born under more than one, with parents from different God's, but be warned! Parents born under the same God will give you definitive bonuses and hindrances related to that specific god. If you have parents to 2 different God's, you will be given a chance to roll for both positives, and both negatives. Higher risk, potentially higher reward.</p>
+			<p class="indent"><b><i>Banth-- </i></b>god of wine mirth and relaxation.</p>
+			<p class="indent"><b><i>Avadere-- </i></b>goddess of deception, mischief, and theives.</p>
+			<p class="indent"><b><i>Zoore-- </i></b>god of monsters, beasts, and the woods.</p>
+			<p class="indent"><b><i>Castor-- </i></b>god of heroes and strength.</p>
+			<p class="indent"><b><i>Nox-- </i></b>god of darkness, death, and sleep.</p>
+			<p class="indent"><b><i>Valk-- </i></b>god of crafting, engineering, and creation.</p>
+			<p class="indent"><b><i>Alacrity-- </i></b>god of whispers, speed, music, and messengers.</p>
+			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
+			<p></p>
+			<!--Because this is still under development, this lets players know which version they are playing-->
+			<h4>V0.351</h4>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Racial Trait" id="ID_DIVINE_LINEAGE" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+		</rules>
+		<!-- From the original Naga+ race, this is a placeholder for the racial traits that will be added to the Edonian race. ##
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_HYPNOTIC_PATTERN" level="5" />
+		</rules>
+		-->
+	</element>
+	<element name="Divine Lineage" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_DIVINE_LINEAGE">
+		<!--Lineage selector-->
+		<sheet display="false" />
+		<rules>
+			<select type="Sub Race" name="Divine Lineage" supports="Edonian" />
+		</rules>
+	</element>
+
+	<!--Banthian Items-->
+	<element name="Banthian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_BANTH">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>Immunity to effects that affect your constitution, i.e. ability draining effects, curses, hazards. Hearty as hell, high health, with the ability to tank a lot of damage, and heal others. High CON and CHS scores.</p>
+			<h4>Negatives</h4>
+			<p>HAS to be buzzed almost all the time or else it negatively effects your health. Rolls all charm and charm like spell saves with disadvantage. Low INT and DEX</p>
+
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Flask or Tankard</li>
+				<li>Pipe, Smoking</li>
+				<li>2x Wine ration</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'5"</set>
+			<set name="weight" modifier="1d4">220 lb.</set>
+		</setters>
+		<rules>
+			<stat name="constitution" value="2" />
+			<stat name="charisma" value="1" />
+			<stat name="intelligence" value="-2" />
+			<stat name="dexterity" value="-1" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEART" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_ALCOHOLIC" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEALER" />
+		</rules>
+	</element>
+
+	<element name="Banthian Heartiness" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_HEART">
+		<description>
+			<p>Due to their lives of mirth and excess, Banthians have developed an extraordinary resilience to curses and drains. Immunity to effects that affect your constitution. (Ability draining effects, curses, hazards)</p>
+		</description>
+		<sheet display="true">
+			<description>Immunity to effects to constitution.</description>
+		</sheet>
+	</element>
+
+	<element name="Winaholic" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_ALCOHOLIC">
+		<description>
+			<p>Due to being raised in a society of party and revelry, Banthians have a natural dependency for alcohol and its effects.</p>
+			<p><b>When under the effects of alcohol:</b> gain +2 Constitution and +8 Hit Points</p>
+			<p><b>When sober:</b> debuff -4 Constitution and -4 Hit Points, add 1 exhaustion for each day sober.</p>
+		</description>
+		<sheet display="true">
+			<description>
+				<p>Inebriated:+2Con, +8HP.
+				Sober:-4Con, -4HP, +1 Exhaustion per day.
+				Disadvantage on saves for charm and charm-like spells.</p>
+			</description>
+		</sheet>
+	</element>
+	
+	<element name="Banthian Hospitality" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_HEALER">
+		<description>
+			<p>Due to their welcoming nature, Banthians have the uncanny ability to know just what someone needs. Banthians are able to heal others with alcohol, tobacco, and other substances equal to 1d6+CHA.</p>
+			<p>When you reach 5th level you gain an additional charge and may add 1d6 to your roll.</p>
+			<p>When you reach 8th level you may add an additional 1d6 to your roll.</p>
+			<p>When you reach 15th level your healing dice are d8.</p>
+			<p>When you reach 20th level you gain two additional charges and your healing dice are d12. Add 2 healing dice.</p>
+		</description>
+		<sheet display="true">
+			<description>1/Long Rest: Heal other using alcohol, tobacco, or other substance for 1d6+{{charisma:modifier}}</description>
+			<description level="5">2/Long Rest: Heal other using alcohol, tobacco, or other substance for 2d6+{{charisma:modifier}}</description>
+			<description level="8">2/Long Rest: Heal other using alcohol, tobacco, or other substance for 3d6+{{charisma:modifier}}</description>
+			<description level="15">2/Long Rest: Heal other using alcohol, tobacco, or other substance for 3d8+{{charisma:modifier}}</description>
+			<description level="20">4/Long Rest: Heal other using alcohol, tobacco, or other substance for 4d12+{{charisma:modifier}}</description>
+		</sheet>
+	</element>
+
+	<!--Avian Items-->
+	<element name="Avian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_AVADERE">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>High dexterity, bonus to all acrobatic skill checks and has abilities specially crafted towards vertical movement (Think spider climb) and bonuses to stealth and slight of hand.</p>
+			<h6>Bonuses:</h6>
+			<ul>
+				<li>+3 Acrobatics</li>
+				<li>+2 Stealth</li>
+				<li>+2 Slight of hand</li>
+			</ul>
+			<h4>Negatives</h4>
+			<p>HAS to steal things on occasion or it negatively effects your health. Low strength score by nature, people are slow to trust you, and you have a minus to persuasion, but a situational bonus to deception.</p>
+			<h6>Penalties:</h6>
+			<ul>
+				<li>-2 Persuasion</li>
+			</ul>
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Thieves' Tools</li>
+				<li>Clothes, Costume</li>
+				<li>String (10 feet)</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="dexterity" value="2" />
+			<stat name="strength" value="-2" />
+			<stat name="innate speed:climb" value="speed" bonus="base" /> <!--If walk speed is desired set value"" to "speed"-->
+			<stat name="acrobatics:misc" value="3" bonus="add" />
+			<stat name="stealth:misc" value="2" bonus="add" />
+			<stat name="sleight of hand:misc" value="2" bonus="add" />
+			<stat name="persuasion:misc" value="-3" bonus="add" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_WITHDRAW" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_TRICKSTER" />
+			<grant type="Racial Trait" id="ID_MOVEMENT_AVADERE_CLIMB" />
+		</rules>
+	</element>
+
+	<element name="Casual Climb" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_MOVEMENT_AVADERE_CLIMB">
+		<description>
+			<p>Avians are found in weird and often uncanny locations. They are sometimes compared to Alpine Ibex (though nobody really knows what animal that is) due to them being found standing on walls as if it were a small hill.</p>
+			<p>As an Avian, when using your climb speed on a surface less than vertical, your hands are free to perform other actions.</p>
+		</description>
+		<sheet display="true">
+			<description>You can climb on near-vertical surfaces with your hands free.</description>
+		</sheet>
+	</element>
+	
+	<element name="Kleptosteresis" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_WITHDRAW">
+		<description>
+			<p>Due to your god's nature coursing through your veins, you are inexorably compelled to steal.</p>
+			<p><b>Once per day:</b> You must steal something.</p>
+			<p><b>On failure to do so:</b> You gain 1 level of exhaustion.</p>
+		</description>
+		<sheet display="true">
+			<description>+1 Exhaustion/Day if you have not stolen anything.</description>
+		</sheet>
+	</element>
+
+	<element name="Tricks of the trade" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_TRICKSTER">
+		<description>
+			<p>Avadere also plays tricks for fun and silly reasons. When you are rolling a deception check that does not benefit yourself in any way, you may add your proficiency bonus and charisma modifier to the check.</p>
+		</description>
+		<sheet display="true">
+			<description>If you are deceiving as a trick, +{{avadere-tricks:bonus}} to your deception check.</description>
+		</sheet>
+		<rules>
+			<stat name="avadere-tricks:bonus" value="proficiency" />
+			<stat name="avadere-tricks:bonus" value="charisma:modifier" />
+		</rules>
+	</element>
+	
+	<!--Zoorian Items-->
+	<element name="Zoorian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_ZOORE">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>High dexterity, with bonuses to athletics and Nature skills, permanently active speak to animals, can roll to speak with Flora as well, with mixed results, bonuses to animal handling, survival and perception.</p>
+			<h6>Bonuses:</h6>
+			<ul>
+				<li>+1 Athletics</li>
+				<li>+2 Nature</li>
+				<li>+2 Animal Handling</li>
+				<li>+2 Survival</li>
+				<li>+1 Perception</li>
+			</ul>
+			
+			<h4>Negatives</h4>
+			<p>HAS to be surrounded by nature or plantlife on occasion or it negatively effects your health. Low charisma and intelligence, rolls all Insight checks with disadvantage.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="dexterity" value="2" />
+			<stat name="charisma" value="-2" />
+			<stat name="intelligence" value="-1" />
+			<stat name="athletics:misc" value="1" bonus="add" />
+			<stat name="nature:misc" value="2" bonus="add" />
+			<stat name="animal handling:misc" value="2" bonus="add" />
+			<stat name="survival:misc" value="2" bonus="add" />
+			<stat name="perception:misc" value="1" bonus="add" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_NATURE" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOORSPEAK" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_TRUST" />
+		</rules>
+	</element>
+
+	<element name="Everyday Dolittle" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOORSPEAK">
+		<description>
+			<p>You were raised in nature, fostered by the god of monsters himself, it is normal for you to communicate with animals.</p>
+			<p>The effects of the spell Speak with Animals are permanently active for you. You may roll to Speak with Plants as well, with mixed limited results.</p>
+			<p><b>Speak With Animals:</b> You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM's discretion.</p>
+			<p><b>Speak With Plants:</b> You imbue plants in an immobile 30-foot Emanation with limited sentience and animation, giving them the ability to communicate with you and follow your simple commands. You can question plants about events in the spell’s area within the past day, gaining information about creatures that have passed, weather, and other circumstances. You can also turn Difficult Terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or you can turn ordinary terrain where plants are present into Difficult Terrain that lasts for the duration. The spell doesn’t enable plants to uproot themselves and move about, but they can move their branches, tendrils, and stalks for you. If a Plant creature is in the area, you can communicate with it as if you shared a common language.</p>
+		</description>
+		<sheet display="true">
+			<description>Permanently active Speak with Animals. Roll a nature check for Speak with Plants.</description>
+		</sheet>
+	</element>
+
+	<element name="The forest does not lie" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOOR_TRUST">
+		<description>
+			<p><i>"The forest does not lie to us, only people do."</i> A saying said by many a Zoorian. As mean as the Zoorians can be they are also the second most honest, prefering to say things as they are.</p>
+			<p>Due to a life of taking people at face value, you have a hard time detecting ill motives. Roll all insight checks at disadvantage.</p>
+		</description>
+		<sheet display="true">
+			<description>Roll all insight checks at disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Fresh Air" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOOR_NATURE">
+		<description>
+			<p>The entire pack sees themselves as a part of the wilderness. And it is out of place for a wolf to be in a concrete jungle.</p>
+			<p>Needs to be in or around significant amounts of plants for at least 1 hour per day or suffer +1 level of exhaustion.</p>
+		</description>
+		<sheet display="true">
+			<description>In nature for 1 hour per day or +1 exhaustion</description>
+		</sheet>
+	</element>
+	
+	<!--Castorian Items-->
+	<element name="Castorian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_CASTOR">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>Extremely high strength, with overall great physicality in regards to acrobatics and athletics. High strength gives situational advantages that only Castorian's can use, IE (pulling a tree out by the roots and using it as a bridge) Rolls all strength saving throws with advantage.</p>
+			<h6>Bonuses:</h6>
+			<ul>
+				<li>+2 Athletics</li>
+				<li>+2 Acrobatics</li>
+				<li>+1 Intimidation</li>
+			</ul>
+				
+			<h4>Negatives</h4>
+			<p>Gullible, and either (or both) you have Dyslexia, or Dyscalculia. Disadvantage on all intelligence based saves (?)</p>
+			<p></p>
+			<p><b>Roll a d6:</b></p>
+			<table class="race-features">
+				<thead>
+					<tr><td class="col-4">Roll</td><td class="col-11">Result</td></tr>
+				</thead>
+				<tr><td>1-2</td><td>Dyscalculia</td></tr>
+				<tr><td>3-4</td><td>Dyslexia</td></tr>
+				<tr><td>5-6</td><td>Both</td></tr>
+			</table>
+			
+			<h6>Penalties:</h6>
+			<ul><li>-2 Insight</li></ul>
+
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Chalk</li>
+				<li>Shovel</li>
+				<li>Caber</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="strength" value="3" />
+			<stat name="athletics:misc" value="2" bonus="add" />
+			<stat name="acrobatics:misc" value="2" bonus="add" />
+			<stat name="intimidation:misc" value="1" bonus="add" />
+			<stat name="insight:misc" value="-2" bonus="add" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DYSABILITY" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DUMDUM" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_MUSCLES" />
+			<grant type="proficiency" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_CABER" />
+		</rules>
+	</element>
+
+	<element name="Castorian Dysability" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_DYSABILITY">
+		<!--Dyslexia/Dyscalculia selector-->
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Dysability" supports="Dys" />
+		</rules>
+	</element>
+		<element name="Dyslexia" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_DYSLEXIA">
+			<supports>Dys</supports>
+			<description>
+				<p>Dyslexia is an alternative term used to refer to a pattern of learning difficulties characterized by problems with accurate or fluent word recognition, poor decoding, and poor spelling abilities.</p>
+			</description>
+			<sheet display="true">
+				<description>You have dyslexia.</description>
+			</sheet>
+		</element>
+
+		<element name="Dyscalculia" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_DYSCALCULIA">
+			<supports>Dys</supports>
+			<description>
+				<p>Dyscalculia is an altemative term used to refer to a pattern of difficulties characterized by problems processing numerical information, learning arithmetic facts, and performing accurate or fluent calculations.</p>
+			</description>
+			<sheet display="true">
+				<description>You have dyscalculia.</description>
+			</sheet>
+		</element>
+
+		<element name="Both" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_DYSABILITY_BOTH">
+			<supports>Dys</supports>
+			<description>
+				<p>You are afflicted with both Dyslexia and Dyscalculia.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DYSLEXIA" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DYSCALCULIA" />
+			</rules>
+		</element>
+
+	<element name="Musclehead" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_DUMDUM">
+		<description>
+			<p><i>"If you're gonna be dumb you gotta be tough."</i></p>
+			<p>Learning was hard in school, and you may have forgotten a few important details. Roll all intelligence saves at disadvantage.</p>
+		</description>
+		<sheet display="true">
+			<description>Roll all intelligence saves at disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Brute Force" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_MUSCLES"><!--Used to be called "Monsterous Strength"-->
+		<description>
+			<p>You are invigorated by the blood and spirit of Castor. With this power you can use your strength in unnatural ways; such as ripping trees from the ground, and other extraordinary possibilities locked to others.</p>
+		</description>
+		<sheet display="true">
+			<description>You have the ability to use strength in ways unheard of by others.</description>
+		</sheet>
+	</element>
+	
+	
+	<!--Noctorian Items-->
+	<element name="Nocturi" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_NOX">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>Able to consume ANYTHING organic, even if it is poisonous or rotting. IMMUNITY to poisons. Permanent Dark vision treated as normal vision, IE VISIBILITY OUTDOORS RULES (Clear day ground level 2 miles in any direction unless blocked) Bonus to perception based around scent. Nocturi dream actively, with a direct connection to the world of dreams, able to contact Nox while asleep regardless of distance.</p>
+			<h4>Negatives</h4>
+			<p>Perception and vision in daylight are severely reduced, with ocular apparatus mitigating the severity, but not eliminating it. Every long rest, they MUST sleep, and cannot be woken up unless they receive direct physical damage.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="constitution" value="2" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+			<grant type="Vision" id="ID_KW_JGC_VISION_NOXSIGHT" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_EAT" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SMELL" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_DREAM" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
+
+		</rules>
+	</element>
+
+	<element name="Noxernal Sight" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NOXSIGHT">
+		<description>
+			<p>Due to their connection to the darkness itself, Nocturi possess permanent dark vision that is treated as normal vision. To them, the night is their day.</p>
+			<p>You can see in dim light using outdoors visibility rules (2 miles in any direction unless blocked)</p>
+		</description>
+		<sheet display="true">
+			<description>You can see in dim light up to 2 miles.</description>
+		</sheet>
+	</element>
+
+	<element name="Decay Incarnate" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_EAT">
+		<description>
+			<p>Decay is a stage of death, and as a patron of death you are part of that cycle. Any organic matter is nutritious to you even if it is poisonous or rotting. You find dried poison ivy to be a delicious snack.</p>
+		</description>
+		<sheet display="true">
+			<description>Able to consume ANYTHING organic, even if it is poisonous or rotting.</description>
+		</sheet>
+	</element>
+
+	<element name="Good Nose" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_SMELL">
+		<description>
+			<p>Stop and smell the roses, what are you rushing for? Your death?</p>
+			<p>When rolling a perception check based on scent, you may add your proficiency bonus, and intelligence modifier to the roll.</p>
+		</description>
+		<sheet display="true">
+			<description>+{{nox-smell:bonus}} to perception checks based on scent.</description>
+		</sheet>
+		<rules>
+			<stat name="nox-smell:bonus" value="proficiency" />
+			<stat name="nox-smell:bonus" value="intelligence:modifier" />
+		</rules>
+	</element>
+
+	<element name="Dream Walker" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_DREAM">
+		<description>
+			<p>Nocturi dream actively, with a direct connection to the world of dreams, able to contact Nox while asleep regardless of distance. As a result, every long rest in which you do sleep you do not awake until you receive direct physical damage.</p>
+			<p>Physical damage includes: bludgeoning, piercing, slashing, force, fire, cold, lightning, acid, necrotic, radiant, and thunder. This excludes Psychic damage.</p>
+		</description>
+		<sheet display="true">
+			<description>You may not take any actions, attune, change nor ready spells while taking a long rest in which HP and spell slots were recovered. If you rest in this way you cannot be woken up unless you receive direct physical damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Photokeratitis" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_SUNBURN">
+		<description>
+			<p>You live in the night and have grown used to the darkness. During the day, your vision is impaired from the light.</p>
+			<p>Perception and vision in daylight are severely reduced, with ocular apparatus mitigating the severity, but not eliminating it. Many of these devices made to protect the eyes utilize tinted lenses, or optical filters; with the high quality ones shielding the sides of the eyes.</p>
+			<p><b>-5 without apparatus, -2 with.</b></p>
+		</description>
+		<sheet display="true">
+			<description>While in sunlight, you suffer -5 to visual perception checks, or -2 with sunglasses.</description>
+		</sheet>
+	</element>
+
+	<element name="Narcolepsy" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY">
+		<description>
+			<p>Your dreams are powerful and active; Comuning with your god in said sleep. It is easy to convince you to sleep. All saves against sleep effects, or to convince you to sleep, are made at disadvantage.</p>
+		</description>
+		<sheet display="true">
+			<description>All saves against sleep effects or being convinced to sleep are made at disadvantage.</description> <!--BALTAG Considering making instant fail-->
+		</sheet>
+	</element>
+	
+	<!--Valkyrie Items-->
+	<element name="Valkyrie" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_VALK">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>Extremely intelligent craftsmen (think artificers) with bonuses to History, Arcana, and Investigation. Able to supplement lack of physical abilities with different tools and inventions both common and custom built.</p>
+			<h6>Bonuses:</h6>
+			<ul>
+				<li>+2 Arcana</li>
+				<li>+2 History</li>
+				<li>+1 Investigation</li>
+			</ul>
+			
+			<h4>Negatives</h4>
+			<p>ADHD, difficult to focus on things that aren't whatever project they are currently working on. HAS to build and create/work on their inventions on occasion or it negatively effects your health. Low strength and dexterity scores, with negatives on all insight and perception rolls, (Disadvantage on all insight rolls against those born under Alacrity)</p>
+			<h6>Penalties:</h6>
+			<ul>
+				<li>-1 Insight</li>
+				<li>-2 Perception</li>
+			</ul>
+
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Abacus</li>
+				<li>One Set of Artisan Tools</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="intelligence" value="3" />
+			<stat name="strength" value="-2" />
+			<stat name="dexterity" value="-1" />
+			<stat name="arcana:misc" value="2" bonus="add" />
+			<stat name="history:misc" value="2" bonus="add" />
+			<stat name="investigation:misc" value="1" bonus="add" />
+			<stat name="insight:misc" value="-1" bonus="add" />
+			<stat name="perception:misc" value="-2" bonus="add" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_TINKER" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_SWEETHEART" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_ITCH" />
+			<select type="Proficiency" name="Artisan Tool, Valkyrie" supports="Creative Tools" />
+		</rules>
+	</element>
+
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARPENTERS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_GLASSBLOWERS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_JEWELERS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_LEATHERWORKERS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_MASONS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS">
+		<supports>Creative Tools</supports>
+	</append>
+
+	<element name="Tinker" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_TINKER"> <!--IMPTAG UNFINISHED. TAKE INSPIRATION FROM ARTIFICER FOR WHAT TO CREATE-->
+		<description>
+			<p>Valk is the god of creation and ingenuity, and you aspire to emulate his creative spirit.</p>
+			<p>You can create devices and contraptions with remarkable ability using artisan tools. Can be situational and use materials from the environment, or can be more elaborate and worked on over time.</p>
+			<p>It is once said that a powerful Valkyrie that was a part of a caravan made a bridge from the trees around a river before the wagon could reach the other side.</p>
+		</description>
+		<sheet display="true">
+			<description>You can create devices and contraptions using artisan tools. Either situationaly or recreationally.</description>
+		</sheet>
+	</element>
+
+	<element name="Beauty" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_SWEETHEART">
+		<description>
+			<p>You admire the art and beauty of not only things and inventions, but also the elegance of a performance or song. You love the efficiency of speed and agility. The wealth of information on the wive's tale impresses you beyond measure. Whether one or all of these apply you have something of an affinity to Alacrians.</p>
+			<p>Due to the relationship of your peoples, Alacrians are easily able to fool you. Roll insight checks at disadvantage against them.</p>
+		</description>
+		<sheet display="true">
+			<description>Disadvantage on all insight checks against those born under Alacrity</description>
+		</sheet>
+	</element>
+
+	<element name="Itch of Inspiration" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_ITCH">
+		<description>
+			<p>You are inspired by the massive intellect of Valk, and his creations. That inspiration manifests as an irresistible urge to create something new. Once per day for an hour that is not a part of a short nor long rest; you must try to create, tinker, or improve something using artisan tools.</p>
+		</description>
+		<sheet display="true">
+			<description>You are often distracted by the need to create. You need to give in to this urge at least once per waking day or you gain +1 exhaustion.</description>
+		</sheet>
+	</element>
+	
+	<!--Alacrian Items-->
+	<element name="Alacrian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY">
+		<!--IMPTAG Needs Jerry to provide negative traits so KW can bake them-->
+		<supports>Edonian</supports>
+		<description>
+			<h4>Sexual Dimorphism</h4>
+			<p>Abilities change based on what gender your character is under Alacrity (this is only a majority, there are some males that have female traits, and some females with male traits.)</p>
+			<h4>Male</h4>
+			<p>Male's are high speed lunatics that MUST GO FAST AND KEEP MOVING AHHH.</p>
+			<p>They are known for incredible speed and agility, but have an addiction to that same speed.</p>
+			<h4>Female</h4>
+			<p>Female's are yellow-ish furred people resembling humanoid Foxes with the ability to tune into a wide network of other Alacrians across the entirety of Eden. Big copper inlayed ears allow these Alacrians to listen to a wide network of information, and a copper tattoo on the tongue allows the ability to broadcast speech directly and silently to this feed of information.</p>
+			<h4>Positives</h4>
+			<p>High charisma scores for both, Higher wisdom for Female coded Alacrians, with higher Dexterity for Male coded Alacrians</p>
+			<h4>Negatives</h4>
+			<p> Negative to stealth.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="2" />
+			<stat name="wisdom" value="1" />
+			<stat name="dexterity" value="1" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ALACRITY_DIMORPH" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VOIDUS" />
+		</rules>
+	</element>
+
+	<element name="Alacrity Trimorph" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ALACRITY_DIMORPH">
+		<!--Alacrity Gender/Sex selector-->
+		<!--Voidus cares not for such distinction between sex and gender. They matter not without a body.-->
+		<sheet display="false" />
+		<rules>
+			<select type="Race Variant" name="Alacrity Dimorph" supports="Alacrian" />
+		</rules>
+	</element>
+
+	<element name="Alacrian Male" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_MALE"> <!--IMPTAG Need to finish-->
+		<supports>Alacrian</supports>
+		<description>
+			<p>Speed freak with hair blown by the wind of running.</p>
+			<h4>Positives</h4>
+			<p>Higher dexterity and movement speed.</p>
+			<h4>Negatives</h4>
+			<p>Addiction for movement and speed. Lower wisdom.</p>
+			
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Chalk</li>
+				<li>Waterskin</li>
+				<li>Alacrian Shoes</li>
+				<li>Messenger Bag</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="gender">Male</set>
+		</setters>
+		<rules>
+			<stat name="innate speed" value="60" bonus="base" />
+			<stat name="dexterity" value="1" />
+			<grant type="Racial Trait" id="ID_ALACRITY_ACTION" />
+			<!--Give cunning action, if dash action is used, all movement must be used-->
+		</rules>
+	</element>
+
+	<element name="Hyper Action" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_ALACRITY_ACTION">
+		<description>
+			<p>You were raised in a society that values speed and agility above all else. Due to this you have developed an inability to remain still. With this hyperactive nature, you can take an additional bonus action on each of your turns. This action can only be used to take the Dash or Disengage action. With this nature even walking feels like standing still; when you take the Dash action with any action, you must use all your movement for that turn.</p>
+		</description>
+		<sheet display="true">
+			<description>You can take an additional bonus action on each of your turns. This action can only be used to take the Dash or Disengage action.
+			When you take the Dash action with any action, you must use all your movement for that turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_FEMALE"> <!--IMPTAG Need to finish-->
+		<supports>Alacrian</supports>
+		<description>
+			<p>Female's are yellow-ish furred people resembling humanoid Foxes.</p>
+			<h4>Positives</h4>
+			<p>Ability to tune into a wide network of other Alacrians across the entirety of Eden. Higher wisdom.</p>
+			<h4>Negatives</h4>
+			<p>Lower dexterity.</p>
+			
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Alacrian Jewelry</li>
+				<li>(a) Weaver's Tools, (B) Cobbler's Tools, or (C) Cook's Utensils</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="gender">Female</set>
+		</setters>
+		<rules>
+			<stat name="wisdom" value="1" />
+			<grant type="Language" id="ID_KWJ_JGC_LANGUAGE_WIVES_TALE" />
+		</rules>
+	</element>
+
+	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_SONGBIRD"> <!--IMPTAG Need to finish-->
+		<supports>Alacrian</supports>
+		<description>
+			<p>Songbirds are extremely rare, taking after the performing aspect of Alacrity. Accuretely able to add to songs ad-hoc.</p>
+			<h4>Positives</h4>
+			<p>Performance bonuses, Higher charisma.</p>
+			<h4>Negatives</h4>
+			<p>Lower dexterity, wisdom. Must sing/perform to people or else it is negative to their health.</p>
+
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Item 1</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="gender">Female</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="1" />
+		</rules>
+	</element>
+
+	<!--Nemerians Items-->
+	<element name="Nemerian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_NEMERA">
+		<supports>Edonian</supports>
+		<description>
+			<h4>Positives</h4>
+			<p>HIGH bonuses to Insight, Investigation, and Persuasion. You have the uncanny ability to see through other people's deceptions, and you are a natural follower of the rules, and generally trusted with many things IE (hey man hold this huge bag of money for me for like a week, thanks)</p>
+			<h4>Negatives</h4>
+			<p>Literally see the world in black and white, Moral Nuance and relativism is a joke only cowards try to tell. Disadvantage on all stealth or sleight of hand rolls (cause only scummy thieves steal things) and you are a strict adherent to whatever is commonly assumed to be the morally correct rule at the time. HAS to follow the rules (under most circumstances), or it negatively effects your health.  Socially disliked hall monitor's though, so... aint gonna be many folk's drinking buddy, unless its another Nemerian.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="-2" />
+			<stat name="insight:misc" value="4" bonus="add" />
+			<stat name="investigation:misc" value="3" bonus="add" />
+			<stat name="persuasion:misc" value="3" bonus="add" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NEMERA_JUSTICE" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NEMERA_PREJUDICE" />
+			<grant type="Vision" id="ID_KW_JGC_VISION_NEMEBW" />
+		</rules>
+	</element>
+
+	<element name="Monochrome" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NEMEBW">
+		<description>
+			<p>There are two sides to the world: right and wrong. You are either with the law or against it, to suggest otherwise is to let the guilty go free.</p>
+			<p>Due to your unique affinity and knowledge of justice; you see the world in black and white.</p>
+		</description>
+		<sheet display="true">
+			<description>You see in black and white.</description>
+		</sheet>
+	</element>
+
+	<element name="Goody Two Shoes" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NEMERA_JUSTICE">
+		<description>
+			<p>Nemera is justice in your eyes and her law absolute. To go against it is unthinkable.</p>
+			<p>Due to your connection with Nemera's principles, it hurts you when you violate them. +1 level of exhaustion for each violation. More serious infractions may result in additional penalties.</p>
+		</description>
+		<sheet display="true">
+			<description>Must follow Nemera's law; +1 exhaustion/crime.</description>
+		</sheet>
+	</element>
+
+	<element name="I'm no criminal" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NEMERA_PREJUDICE">
+		<description>
+			<p>Those with nothing to hide are not criminals. Anybody who practices how to hide their actions is suspect.</p>
+			<p>Due expunging any thought of hiding from your mind all your life, you have no idea how to start. All slight of hand and stealth checks are rolled at disadvantage.</p>
+		</description>
+		<sheet display="true">
+			<description>All slight of hand and stealth checks are at disadvantage.</description>
+		</sheet>
+	</element>
+
+	<!--Mixed!!!-->
+	<element name="Half-Breed" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_HALF_BREED">
+		<supports>Edonian</supports>
+		<description>
+			<p>Description</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">5'3"</set>
+			<set name="weight" modifier="1d4">110 lb.</set>
+		</setters>
+		<rules>
+			<!--Basically give a selection that allows the player to choose their mother and their father, each of those drop downs then leads the player to select from 2 good and 2 bad traits in a one,other,both,neither format-->
+			<grant type="Racial Trait" id="ID_RACIAL_MIX_MOTHER" />
+			<grant type="Racial Trait" id="ID_RACIAL_MIX_FATHER" />
+		</rules>
+	</element>
+
+	<element name="Mother" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_MOTHER">
+		<sheet display="false" />
+		<rules>
+			<select type="Race Variant" name="Mother" supports="Edonian_Mix" />
+		</rules>
+	</element>
+	<element name="Father" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_FATHER">
+		<sheet display="false" />
+		<rules>
+			<select type="Race Variant" name="Father" supports="Edonian_Mix" />
+		</rules>
+	</element>
+
+	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>Placeholder Text</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Alacrity Positive 1" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1"/>
+			<select type="Racial Trait" name="Alacrity Positive 2" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P2"/>
+			<select type="Racial Trait" name="Alacrity Negative 1" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N1"/>
+			<select type="Racial Trait" name="Alacrity Negative 2" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N2"/>
+		</rules>
+	</element>
+		<element name="Wive's Tale" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1</supports>
+			<description>
+				<p>You have access to the the wive's tale.</p>
+				<p>The wive's tale is an ability to tune into a wide network of other Alacrians across the entirety of Eden.</p>
+			</description>
+			<sheet display="true" />
+			<description>You have access to the wive's tale</description>
+		</element>
+		<element name="Alacrian Poise" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_P2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P2</supports>
+			<description>
+				<p>You have gained the good understanding and determination of Avedere's children.</p>
+				<p><b>You gain:</b></p>
+				<li>2 Charisma</li>
+				<li>2 Wisdom</li>
+				<li>1 Dexterity</li>
+			</description>
+			<sheet display="true" />
+				<rules>
+					<stat name="charisma" value="2" />
+					<stat name="wisdom" value="2" />
+					<stat name="dexterity" value="1" />
+				</rules>
+		</element>
+
+	<!--Dev Items-->
+
+	<element name="Voidian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_VOID">
+		<supports>Null</supports>
+		<description>
+			<h1>Positives</h1><!--Large bold header-->
+			<h2>trapped</h2><!--Looks same as h1-->
+			<h3>Forgotten</h3><!--Looks same as h1-->
+			<h4>normality</h4><!--Section header with split line-->
+			<h5>rescinded</h5><!--SubSection header?-->
+			<h6>Where am i?</h6><!--Looks like bold text, useless-->
+			<h7>If i am dead...</h7><!--Regular text-->
+			<p>Then where does that leave you?</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d10">2'3"</set>
+			<set name="weight" modifier="1d4">0 lb.</set>
+		</setters>
+		<rules>
+			<stat name="constitution" value="-2" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VOIDUS" />
+			<grant type="Condition" id="ID_KWJ_JGC_IMMUNITY_VOID" />
+		</rules>
+	</element>
+
+	<element name="Immunity (Zzz
+			 Other Senses: Example text after carriage return)" type="Condition" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_IMMUNITY_VOID">
+		<supports>Immunity</supports>
+		<description>I am the card descriptor for the Void immunity condition.</description> <!--Displays nothing for conditions-->
+		<sheet display="true">
+			<description>I am the sheet description for the Void immunity condition.</description> <!--Displays nothing for conditions-->
+		</sheet>
+	</element>
+	
+	<element name="IT'S NEVERENDING" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VOIDUS">
+		<description>
+			<p>I am Voidus. The god of the unexistant. That which was never meant to be. That which will never be. That which will never be seen.</p>
+		</description>
+		<sheet display="true">
+			<description>Something.... went wrong when you were born... Didn't it?</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="-10" />
+			<stat name="intelligence" value="30" />
+			<stat name="wisdom" value="30" />
+			<stat name="charisma" value="-20" />
+		</rules>
+	</element>
+	
+</elements>
