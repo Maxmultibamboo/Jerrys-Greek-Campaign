@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+
+	<info>
+		<update version="0.352.002">
+			<file name="spells.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/spells.xml" />
+		</update>
+	</info>
+	
+
+	
+	<!-- Change to alacrian?
+	<element name="Laughing Broth" type="Spell" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_SPELL_LAUGHING_BROTH">
+		<supports>Bard, Banthian</supports>
+		<description>
+			<p>A creature of your choice that you can see within range regains hit points equal to 1d6 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p>
+			<p>Spell slot required is reduced by 1 level when touching target creature.</p>
+			<p class="indent">
+				<b><i>At Higher Levels.</i></b> When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d6 for each slot level above 2nd.
+			</p>
+			<p><i>"Banthians know how to un-poop someone's party. In an embarassing moment, sometimes the best thing is someone to be embarrassing with."</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Healing</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent" />
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+	-->
+
+</elements>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
-	
+
+	<info>
+		<update version="0.352.002">
+			<file name="items-mounts.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-mounts.xml" />
+		</update>
+	</info>
 	
 	<!--
 	<element name="Camel" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_CAMEL">

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+
+	<info>
+		<update version="0.352.002">
+			<file name="items-tools.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-tools.xml" />
+		</update>
+	</info>
 	
 	<element name="Messenger Bag" type="Item" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ITEM_MESSENGER_BAG">
 		<description>

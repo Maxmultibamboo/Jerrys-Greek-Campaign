@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
 
+	<info>
+		<update version="0.352.002">
+			<file name="background-banthian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-banthian.xml" />
+		</update>
+	</info>
+
+
 	<!--
 	<element name="Charlatan" type="Background" source="Player’s Handbook" id="ID_BACKGROUND_CHARLATAN">
 		<description>

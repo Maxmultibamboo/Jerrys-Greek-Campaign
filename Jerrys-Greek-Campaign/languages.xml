@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
-	
-	
+
+	<info>
+		<update version="0.352.002">
+			<file name="languages.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/languages.xml" />
+		</update>
+	</info>
 	
 	<!-- standard -->
 	<!--

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
 
+	<info>
+		<update version="0.352.002">
+			<file name="items-gear.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-gear.xml" />
+		</update>
+	</info>
+
 	<element name="Pipe, Smoking" type="Item" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ITEM_SMOKING_PIPE">
 		<description>
 			<p>A small little pipe used for smoking. It can be loaded with tobacco, pipeweed, herbs or other substances for inhalation.</p>
@@ -19,8 +25,8 @@
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
-			<set name="cost" currency="sp">20</set>
-			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="cp">60</set> <!--BALTAG Price should be 120 cp but due to 20 sp being way too much nerfed it.-->
+			<set name="weight" lb="6.75">6 3/4 lb.</set>
 			<set name="stackable">true</set>
 		</setters>
 	</element>

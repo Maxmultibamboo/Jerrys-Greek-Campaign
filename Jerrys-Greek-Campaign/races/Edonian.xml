@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+
+	<info>
+		<update version="0.352.002">
+			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
+		</update>
+	</info>
+	
 	<element name="Edonian" type="Race" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_RACE_GOD">
 		<description>
 			<p>In the land of Eden, where God's and their patrons live side by side, everything is serene. Each and every God love's their followers with an unbeatable passion, seeing them as their children. And they, are the perfect parent. "A mother's love is beaten only by the love of their God"</p>
@@ -17,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V0.351</h4>
+			<h4>V0.352.002</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -57,6 +64,23 @@
 				<li>Pipe, Smoking</li>
 				<li>2x Wine ration</li>
 			</ul>
+
+			<h1>Starting Stats</h1>
+			<p>System used should be point buy. These are the minimum stats you must have before using the rest of your points:</p>
+			<table class="race-features">
+				<thead>
+					<tr><td>Strength</td><td>Dexterity</td><td>Constitution</td><td>Intelligence</td><td>Wisdom</td><td>Charisma</td></tr>
+				</thead>
+				<tr>
+					<td>10</td>
+					<td>8</td>
+					<td>15</td>
+					<td>8</td>
+					<td>10</td>
+					<td>15</td>
+				</tr>
+			</table>
+			<p>If the following stats do not leave you with 8 points remaining, contact your DM.</p>
 		</description>
 		<sheet display="false" />
 		<setters>
@@ -64,16 +88,19 @@
 			<set name="weight" modifier="1d4">220 lb.</set>
 		</setters>
 		<rules>
-			<stat name="constitution" value="2" />
+			<stat name="constitution" value="3" />
 			<stat name="charisma" value="1" />
 			<stat name="intelligence" value="-2" />
 			<stat name="dexterity" value="-1" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEART" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_ALCOHOLIC" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEALER" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_CONCORD_GRAPES" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_GOAD_GETTER" />
+			<!--60 ft Goad Getter 3 at a time 2/LR; LVL 8 "or" you draw aggro from 3 enemies;LVL 10 is 3/LR. Grapes is 1/LR summon wineskin heals 3 charges at 1d6+CON-->
 		</rules>
 	</element>
-
+	
 	<element name="Banthian Heartiness" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_HEART">
 		<description>
 			<p>Due to their lives of mirth and excess, Banthians have developed an extraordinary resilience to curses and drains. Immunity to effects that affect your constitution. (Ability draining effects, curses, hazards)</p>
@@ -83,19 +110,79 @@
 		</sheet>
 	</element>
 
+	<element name="Concord Grapes" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_CONCORD_GRAPES">
+		<description>
+			<p>You can summon wineskin(s) in the inventory of a target creature you can see at a range of 30 feet once per long rest. You may summon 3 charges of wine split amongst any number of wineskins. Each charge heals for 1d6 + your Constitution modifier.</p>
+			<p>The creature using their wineskin as an action may consume any number of charges left within the wineskin. If the wineskin is not consumed within 1 minute, it disappears along with any remaining charges. Upon using the last charge, the wineskin disappears.</p>
+			<p class="indent">
+				<b><i>At Higher Levels.</i></b> At 5th level you gain 1 additional charge you may allocate.</p>
+			<p class="indent">At 8th level each charge heals for 1d8 + your constitution modifier. Gain 1/Long Rest.</p>
+			<p class="indent">At 12th level you gain 3 additional charges. Gain additional 1/Long Rest.</p>
+		</description>
+		<sheet display="true" action="Action" usage="1/Long Rest">
+			<description>Give 3 charges of wine to target creatures, wine lasts 1 minute and heals for 1d6+{{constitution:modifier}}.
+			Requires action to use one or more charges.</description>
+			<description level="5">Give 4 charges of wine to target creatures, wine lasts 1 minute and heals for 1d6+{{constitution:modifier}}.
+			Requires action to use one or more charges.</description>
+			<description level="8" usage="2/Long Rest">Give 4 charges of wine to target creatures, wine lasts 1 minute and heals for 1d8+{{constitution:modifier}}.
+			Requires action to use one or more charges.</description>
+			<description level="12" usage="3/Long Rest">Give 7 charges of wine to target creatures, wine lasts 1 minute and heals for 1d8+{{constitution:modifier}}.
+			Requires action to use one or more charges.</description>
+		</sheet>
+	</element>
+
+	<element name="Goad Getter" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_GOAD_GETTER">
+		<description>
+			<p><i>"Chug! Chug! Chug! Chug!"</i></p>
+			<p>Target 3 creatures that can hear you within 60 feet, and choose Boon.</p>
+			<p><b>Boon:</b> Targets may use any healing item as a free action rather than a bonus action or action.</p>
+			<p><b>Bait:</b> Targets must succeed a Charisma saving throw of 10 + your proficiency bonus + your charisma modifier or are forced to target you with all positive and negative effects on their next turn.</p>
+			<p class="indent">
+				<b><i>At Higher Levels.</i></b> At 8th level you gain the ability to instead choose Bait.</p>
+			<p class="indent">At 15th level you gain additional 1/Long Rest.</p>
+		</description>
+		<sheet display="true" action="Bonus Action" usage="2/Long Rest">
+			<description>Target 3 creatures and choose to boon all of them.
+				<b>Boon:</b> Targets may use any healing item as free action.</description>
+			<description level="8" usage="2/Long Rest">Target 3 creatures and choose to boon or bait all of them.
+			<b>Boon:</b> Targets may use any healing item as free action.
+			<b>Bait:</b> Targets must succeed a DC {{dc:goading banth}} charisma saving throw or target you with all actions/effects next turn.</description>
+			<description level="15" usage="3/Long Rest">Target 3 creatures and choose to boon or bait all of them.
+			<b>Boon:</b> Targets may use any healing item as free action.
+			<b>Bait:</b> Targets must succeed a DC {{dc:goading banth}} charisma saving throw or target you with all actions/effects next turn.</description>
+		</sheet>
+		<rules>
+			<stat name="dc:goading banth" value="10" />
+			<stat name="dc:goading banth" value="proficiency" />
+			<stat name="dc:goading banth" value="charisma:modifier" />
+		</rules>
+	</element>
+
 	<element name="Winaholic" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_ALCOHOLIC">
 		<description>
 			<p>Due to being raised in a society of party and revelry, Banthians have a natural dependency for alcohol and its effects.</p>
 			<p><b>When under the effects of alcohol:</b> gain +2 Constitution and +8 Hit Points</p>
 			<p><b>When sober:</b> debuff -4 Constitution and -4 Hit Points, add 1 exhaustion for each day sober.</p>
+			<p><b>Natural Armor:</b> Add 3+Strength modifier to your AC when not wearing armor.</p>
 		</description>
 		<sheet display="true">
 			<description>
 				<p>Inebriated:+2Con, +8HP.
-				Sober:-4Con, -4HP, +1 Exhaustion per day.
-				Disadvantage on saves for charm and charm-like spells.</p>
+				Sober:-4Con, -4HP, +1 Exhaustion per day. AC: {{ac:calculation}}
+				Disadvantage on saves for charm and charm-like spells.
+			Without Armor AC: {{ac:drunken stooper:display}}</p> <!--Check if the sober AC displays correctly-->
 			</description>
 		</sheet>
+		<rules>
+			<stat name="ac:drunken stooper" value="3" />
+			<stat name="ac:drunken stooper" value="strength:modifier" />
+
+			<stat name="ac:drunken stooper:display" value="ac:drunken stooper" />
+			<stat name="ac:drunken stooper:display" value="ac:calculation" />
+			
+
+			<stat name="ac:misc" value="ac:drunken stooper" bonus="bonus" equipped="[armor:none]" alt="Winaholic (Banthian)" /> <!--This impliments the armor benefit. Check first if AC is wrong-->
+		</rules>
 	</element>
 	
 	<element name="Banthian Hospitality" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_BANTH_HEALER">
@@ -149,7 +236,6 @@
 		<rules>
 			<stat name="dexterity" value="2" />
 			<stat name="strength" value="-2" />
-			<stat name="innate speed:climb" value="speed" bonus="base" /> <!--If walk speed is desired set value"" to "speed"-->
 			<stat name="acrobatics:misc" value="3" bonus="add" />
 			<stat name="stealth:misc" value="2" bonus="add" />
 			<stat name="sleight of hand:misc" value="2" bonus="add" />
@@ -158,27 +244,42 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_WITHDRAW" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_TRICKSTER" />
 			<grant type="Racial Trait" id="ID_MOVEMENT_AVADERE_CLIMB" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_JUMP" />
 		</rules>
 	</element>
 
 	<element name="Casual Climb" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_MOVEMENT_AVADERE_CLIMB">
 		<description>
-			<p>Avians are found in weird and often uncanny locations. They are sometimes compared to Alpine Ibex (though nobody really knows what animal that is) due to them being found standing on walls as if it were a small hill.</p>
-			<p>As an Avian, when using your climb speed on a surface less than vertical, your hands are free to perform other actions.</p>
+			<p>Avians are found in weird and often uncanny locations. They are sometimes compared to spiders with the way they get into places.</p>
+			<p>As an Avian, when using your climb speed on a surface less than vertical, extremely rough, or gripable; you have one hand free to perform other actions.</p>
 		</description>
 		<sheet display="true">
-			<description>You can climb on near-vertical surfaces with your hands free.</description>
+			<description>You can climb on near-vertical surfaces with one hand free.</description>
+		</sheet>
+		<rules>
+			<stat name="speed:climb" value="speed" bonus="race" /><!--If walk speed is desired set value"" to "speed"-->
+		</rules>
+	</element>
+
+	<element name="Polybatics" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_JUMP">
+		<description>
+			<p>Avadere moves in mysterious ways, literally. Your connection to her makes parkour, acrobatics, and other movements as unnoticable as normal walking.</p>
+			<p>Because of this, your modifier for calculating long jumps and regular jumping is dexterity instead of strength.</p>
+		</description>
+		<sheet display="true">
+			<description>Use DEX instead of STR for all jumping calculations.</description>
 		</sheet>
 	</element>
-	
+
 	<element name="Kleptosteresis" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_WITHDRAW">
 		<description>
 			<p>Due to your god's nature coursing through your veins, you are inexorably compelled to steal.</p>
 			<p><b>Once per day:</b> You must steal something.</p>
 			<p><b>On failure to do so:</b> You gain 1 level of exhaustion.</p>
+			<p>Exhaustion gained from this trait is only lost by appeasing your god, or the condition of this trait.</p>
 		</description>
 		<sheet display="true">
-			<description>+1 Exhaustion/Day if you have not stolen anything.</description>
+			<description>+1 Exhaustion/Day if you have not stolen anything. Exhaustion does not clear on rest.</description>
 		</sheet>
 	</element>
 
@@ -212,6 +313,12 @@
 			
 			<h4>Negatives</h4>
 			<p>HAS to be surrounded by nature or plantlife on occasion or it negatively effects your health. Low charisma and intelligence, rolls all Insight checks with disadvantage.</p>
+
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Longbow</li>
+			</ul>
 		</description>
 		<sheet display="false" />
 		<setters>
@@ -236,9 +343,7 @@
 	<element name="Everyday Dolittle" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOORSPEAK">
 		<description>
 			<p>You were raised in nature, fostered by the god of monsters himself, it is normal for you to communicate with animals.</p>
-			<p>The effects of the spell Speak with Animals are permanently active for you. You may roll to Speak with Plants as well, with mixed limited results.</p>
-			<p><b>Speak With Animals:</b> You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM's discretion.</p>
-			<p><b>Speak With Plants:</b> You imbue plants in an immobile 30-foot Emanation with limited sentience and animation, giving them the ability to communicate with you and follow your simple commands. You can question plants about events in the spell’s area within the past day, gaining information about creatures that have passed, weather, and other circumstances. You can also turn Difficult Terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or you can turn ordinary terrain where plants are present into Difficult Terrain that lasts for the duration. The spell doesn’t enable plants to uproot themselves and move about, but they can move their branches, tendrils, and stalks for you. If a Plant creature is in the area, you can communicate with it as if you shared a common language.</p>
+			<p>You share a common language with all animals, however plants' dialect is a little bit harder to understand and requires a roll.</p>
 		</description>
 		<sheet display="true">
 			<description>Permanently active Speak with Animals. Roll a nature check for Speak with Plants.</description>
@@ -258,10 +363,10 @@
 	<element name="Fresh Air" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOOR_NATURE">
 		<description>
 			<p>The entire pack sees themselves as a part of the wilderness. And it is out of place for a wolf to be in a concrete jungle.</p>
-			<p>Needs to be in or around significant amounts of plants for at least 1 hour per day or suffer +1 level of exhaustion.</p>
+			<p>Needs to be in or around significant amounts of plants for at least 1 hour per day or suffer +1 level of exhaustion. Exhaustion does not clear on rest.</p>
 		</description>
 		<sheet display="true">
-			<description>In nature for 1 hour per day or +1 exhaustion</description>
+			<description>In nature for 1 hour per day or +1 exhaustion. Exhaustion only clears on exposure.</description>
 		</sheet>
 	</element>
 	
@@ -785,7 +890,7 @@
 	<element name="Father" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_FATHER">
 		<sheet display="false" />
 		<rules>
-			<select type="Race Variant" name="Father" supports="Edonian_Mix" />
+			<select type="Race Variant" name="Father" supports="Edonian_Mix" number="2"/> <!--Test to see what happens on multi-selection-->
 		</rules>
 	</element>
 

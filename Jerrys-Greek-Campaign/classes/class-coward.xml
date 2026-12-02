@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+
+	<info>
+		<update version="0.352.002">
+			<file name="class-coward.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/classes/class-coward.xml" />
+		</update>
+	</info>
+	
 	
 	<!--
 	<element name="Monk" type="Class" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_MONK">

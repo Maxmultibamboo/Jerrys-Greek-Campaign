@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
 
+	<info>
+		<update version="0.352.002">
+			<file name="items-packs.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-packs.xml" />
+		</update>
+	</info>
+	
 	<!--
 	<element name="Burglar’s Pack" type="Item" source="Player’s Handbook" id="ID_WOTC_ITEM_BURGLARS_PACK">
 		<description>

@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+
+	<info>
+		<update version="0.352.002">
+			<file name="source.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/source.xml" />
+		</update>
+	</info>
+	
 	<element name="Jerry's Greek Campaign" type="Source" source="Jerry" id="ID_KWJ_JERRY_GREEK_CAMPAIGN">
 		<description>
 			<![CDATA[
