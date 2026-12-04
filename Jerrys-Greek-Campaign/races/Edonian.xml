@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.004">
+		<update version="0.352.005">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -1027,7 +1027,7 @@
 		<description>
 			<p>Nemera is justice in your eyes and her law absolute. To go against it is unthinkable.</p>
 			<p>Due to your connection with Nemera's principles, it hurts you when you violate them. +1 level of exhaustion for each violation. More serious infractions may result in additional penalties.</p>
-			<p>Exhaustion is not cleared on rest. Exhaustion can be cleared by either talking to Nemera or reading the CNE &sect; 24 Violations, Chapter 12 Punishments and carrying out the punishments listed.</p> <!--IMPTAG Ensure this isn't being too nerdy in outlining the literal area of the book it's in.-->
+			<p>Exhaustion is not cleared on rest. Exhaustion can be cleared by either talking to Nemera or reading the CNE § 24 Violations, Chapter 12 Punishments and carrying out the punishments listed.</p> <!--IMPTAG Ensure this isn't being too nerdy in outlining the literal area of the book it's in.-->
 		</description>
 		<sheet display="true">
 			<description>Must follow Nemera's law; +1 exhaustion/crime. Cleared only on Nemerian reconciliation.</description>
