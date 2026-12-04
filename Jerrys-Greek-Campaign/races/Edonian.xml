@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.008">
+		<update version="0.352.009">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V0.352.004</h4>
+			<h4>V0.352.009</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -989,7 +989,7 @@
 			<h2>Equipment</h2>
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
-				<li>Code of Nemera's Edicts</li> <!--ITEMTAG Need to add this item-->
+				<li>Code of Nemera's Edicts</li>
 				<li>Scale, Merchant's</li>
 				<li>Manacles</li> <!--BALTAG Check if overpowered to award-->
 				<li>Lock</li> <!--BALTAG Check if overpowered to award-->
@@ -1027,8 +1027,9 @@
 		<description>
 			<p>Nemera is justice in your eyes and her law absolute. To go against it is unthinkable.</p>
 			<p>Due to your connection with Nemera's principles, it hurts you when you violate them. +1 level of exhaustion for each violation. More serious infractions may result in additional penalties.</p>
-			<p>Exhaustion is not cleared on rest. Exhaustion can be cleared by either talking to Nemera or reading the CNE Section 24 Violations, Chapter 12 Punishments and carrying out the punishments listed.</p> <!--IMPTAG Ensure this isn't being too nerdy in outlining the literal area of the book it's in.-->
-			<![CDATA[<p>Text &sect; 24 &#167; text and yet try it directly? §</p>]]>
+			<![CDATA[<p>Exhaustion is not cleared on rest. Exhaustion can be cleared by either talking to Nemera or reading the CNE § 24 Violations, Chapter 12 Punishments and carrying out the punishments listed.</p>]]> <!--IMPTAG Ensure this isn't being too nerdy in outlining the literal area of the book it's in.-->
+			<!--HTML Data used to be able to use section symbol in description text inside the cards.
+			Description in Aurora renders HTML bodies but can only accept ampersands and character number codes, not actual characters. When wrapped in HTML data it renders character as-is I think...-->
 		</description>
 		<sheet display="true">
 			<description>Must follow Nemera's law; +1 exhaustion/crime. Cleared only on Nemerian reconciliation.</description>
