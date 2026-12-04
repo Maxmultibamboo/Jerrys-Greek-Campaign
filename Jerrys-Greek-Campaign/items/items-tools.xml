@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.002">
+		<update version="0.352.003">
 			<file name="items-tools.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-tools.xml" />
 		</update>
 	</info>
@@ -18,7 +18,47 @@
 			<set name="stash" lb="50" weightless="true">true</set>
 		</setters>
 	</element>
+
+	<element name="Gym Bag" type="Item" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ITEM_GYM_BAG">
+		<description>
+			<p>A sturdy bag used to carry workout equipment and other gym-related items. It can carry up to 300 lbs. of weights, resistance bands, and other training gear.</p>
+		</description>
+		<setters>
+			<set name="category">Tools</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="2">2 lbs.</set>
+			<set name="stash" lb="300" weightless="true">true</set>
+		</setters>
+	</element>
 	
+	<element name="Versatile Toolkit" type="Item" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ITEM_VERSATILE_TOOLKIT">
+		<description>
+			<p>A collection of portable tools useful for various tasks, including carpentry, smithing, and other crafts.</p>
+			<p class="indent"><strong><em>Components.</em></strong> The toolkit includes a hammer, a saw, pliers, screwdrivers, a small knife, empty vials, and other useful tools.</p>
+			<p class="indent"><strong><em>History.</em></strong> This tool proficiency aids you in identifying the use and style of various buildings, trinkets, and items.</p>
+			<p class="indent"><strong><em>Investigation.</em></strong> You gain additional insight when inspecting areas for hidden mechanisms or secret compartments.</p>
+			<p class="indent"><strong><em>Perception.</em></strong> You can spot irregularities in walls or floors, making it easier to find trap doors and secret passages.</p>
+			<p class="indent"><strong><em>Fortify.</em></strong> With 1 minute of work and raw materials, you can make a door or window harder to force open. Increase the DC needed to open it by 5.</p>
+			<p class="indent"><strong><em>Temporary Shelter.</em></strong> As part of a long rest, you can construct a poor quality cabin or a similar shelter to keep your group dry and in the shade for the duration of the rest. Because it was fashioned quickly from whatever wood was available unless 30 gp is spent on materials, the shelter will collapse after 1d3 days. Otherwise, it will become a high-quality shelter.</p>
+			<h5>CARPENTER’S TOOLS</h5>
+			<table>
+				<thead>
+					<tr><td>Activity</td><td class="col-10">DC</td></tr>
+				</thead>
+				<tr><td>Build a simple wooden structure</td><td>10</td></tr>
+				<tr><td>Design a complex wooden structure</td><td>15</td></tr>
+				<tr><td>Find a weak point in a wooden wall</td><td>15</td></tr>
+				<tr><td>Pry apart a door</td><td>20</td></tr>
+			</table>
+		</description>
+		<setters>
+			<set name="category">Tools</set>
+			<set name="cost" currency="gp">8</set>
+			<set name="weight" lb="6">6 lbs.</set>
+			<set name="type">Tool</set>
+			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_TOOL_PROFICIENCY_VERSATILE_TOOLS</set>
+		</setters>
+	</element>
 	
 	<!--
 	<element name="Alchemist’s Supplies" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_TOOL_ALCHEMISTS_SUPPLIES">

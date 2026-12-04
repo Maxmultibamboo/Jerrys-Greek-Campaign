@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.002">
+		<update version="0.352.003">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -261,8 +261,9 @@
 		</rules>
 	</element>
 
-	<element name="Polybatics" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_JUMP">
+	<element name="Fleet of Foot" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_AVADERE_JUMP">
 		<description>
+			<p>You were rolling, tumbling, and flipping before you can walk.</p>
 			<p>Avadere moves in mysterious ways, literally. Your connection to her makes parkour, acrobatics, and other movements as unnoticable as normal walking.</p>
 			<p>Because of this, your modifier for calculating long jumps and regular jumping is dexterity instead of strength.</p>
 		</description>
@@ -337,6 +338,7 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_NATURE" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOORSPEAK" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_TRUST" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_PREDATOR" />
 		</rules>
 	</element>
 
@@ -369,6 +371,17 @@
 			<description>In nature for 1 hour per day or +1 exhaustion. Exhaustion only clears on exposure.</description>
 		</sheet>
 	</element>
+
+	<element name="Cryptic" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_ZOOR_PREDATOR">
+		<description>
+			<p>Zoore is the god of monsters, and you are far from harmless.</p>
+			<p>As a result of your predatory nature, you move completely silent in nature and you roll all stealth checks in or involving nature at advantage.</p>
+			<p>Difficult terrain is normal for you.</p>
+		</description>
+		<sheet display="true">
+			<description>Move silent in nature, and treat difficult terrain as normal terrain. Stealth checks involving nature roll at advantage.</description>
+		</sheet>
+	</element>
 	
 	<!--Castorian Items-->
 	<element name="Castorian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_CASTOR">
@@ -378,9 +391,9 @@
 			<p>Extremely high strength, with overall great physicality in regards to acrobatics and athletics. High strength gives situational advantages that only Castorian's can use, IE (pulling a tree out by the roots and using it as a bridge) Rolls all strength saving throws with advantage.</p>
 			<h6>Bonuses:</h6>
 			<ul>
-				<li>+2 Athletics</li>
+				<li>+4 Athletics</li>
 				<li>+2 Acrobatics</li>
-				<li>+1 Intimidation</li>
+				<li>+4 Intimidation</li>
 			</ul>
 				
 			<h4>Negatives</h4>
@@ -397,14 +410,15 @@
 			</table>
 			
 			<h6>Penalties:</h6>
-			<ul><li>-2 Insight</li></ul>
+			<ul><li>-4 Insight</li></ul>
 
 			<h2>Equipment</h2>
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
 				<li>Chalk</li>
 				<li>Shovel</li>
-				<li>Caber</li>
+				<li>(a) Caber or (b) Kettle Bell</li>
+				<li>Gym Bag</li>
 			</ul>
 		</description>
 		<sheet display="false" />
@@ -413,15 +427,16 @@
 			<set name="weight" modifier="1d4">110 lb.</set>
 		</setters>
 		<rules>
-			<stat name="strength" value="3" />
-			<stat name="athletics:misc" value="2" bonus="add" />
+			<stat name="strength" value="6" />
+			<stat name="athletics:misc" value="4" bonus="add" />
 			<stat name="acrobatics:misc" value="2" bonus="add" />
-			<stat name="intimidation:misc" value="1" bonus="add" />
-			<stat name="insight:misc" value="-2" bonus="add" />
+			<stat name="intimidation:misc" value="4" bonus="add" />
+			<stat name="insight:misc" value="-4" bonus="add" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DYSABILITY" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DUMDUM" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_MUSCLES" />
-			<grant type="proficiency" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_CABER" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_GUNSHOW" />
+			<grant type="proficiency" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM" />
 		</rules>
 	</element>
 
@@ -468,9 +483,10 @@
 		<description>
 			<p><i>"If you're gonna be dumb you gotta be tough."</i></p>
 			<p>Learning was hard in school, and you may have forgotten a few important details. Roll all intelligence saves at disadvantage.</p>
+			<p>Hopefully you can cheat off of the smart kid, roll all insight rolls against Valkyrie at disadvantage.</p>
 		</description>
 		<sheet display="true">
-			<description>Roll all intelligence saves at disadvantage.</description>
+			<description>Roll all intelligence saves at disadvantage. Roll all insight rolls against Valkyrie at disadvantage.</description>
 		</sheet>
 	</element>
 
@@ -482,7 +498,21 @@
 			<description>You have the ability to use strength in ways unheard of by others.</description>
 		</sheet>
 	</element>
-	
+
+	<element name="Gunshow" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_GUNSHOW">
+		<description>
+			<p>Your strength is to be as feared as a hydraulic press with no safety guard.</p>
+			<p>All of your intimidation rolls may be made with your strength modifier instead of your Charisma modifier.</p>
+		</description>
+		<sheet display="true">
+			<description>You may substitute intimidation for +{{GunShow:Intimidation}}.</description>
+		</sheet>
+		<rules>
+			<stat name="GunShow:Intimidation" value="4" />
+			<stat name="GunShow:Intimidation" value="strength:modifier" />
+			<stat name="GunShow:Intimidation" value="proficiency" />
+		</rules>
+	</element>
 	
 	<!--Noctorian Items-->
 	<element name="Nocturi" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_NOX">
@@ -492,6 +522,12 @@
 			<p>Able to consume ANYTHING organic, even if it is poisonous or rotting. IMMUNITY to poisons. Permanent Dark vision treated as normal vision, IE VISIBILITY OUTDOORS RULES (Clear day ground level 2 miles in any direction unless blocked) Bonus to perception based around scent. Nocturi dream actively, with a direct connection to the world of dreams, able to contact Nox while asleep regardless of distance.</p>
 			<h4>Negatives</h4>
 			<p>Perception and vision in daylight are severely reduced, with ocular apparatus mitigating the severity, but not eliminating it. Every long rest, they MUST sleep, and cannot be woken up unless they receive direct physical damage.</p>
+			
+			<h2>Equipment</h2>
+			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
+			<ul>
+				<li>Herbalist's Kit</li>
+			</ul>
 		</description>
 		<sheet display="false" />
 		<setters>
@@ -507,17 +543,19 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_DREAM" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
-
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" /><!--BALTAG Might be redundant.-->
 		</rules>
 	</element>
 
 	<element name="Noxernal Sight" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NOXSIGHT">
 		<description>
+			<p><i>"Most people see darkness as the absence of light, however Nocturi know better."</i></p>
 			<p>Due to their connection to the darkness itself, Nocturi possess permanent dark vision that is treated as normal vision. To them, the night is their day.</p>
-			<p>You can see in dim light using outdoors visibility rules (2 miles in any direction unless blocked)</p>
+			<p>You can see in total darkness using outdoors visibility rules (2 miles in any direction unless blocked)</p>
 		</description>
 		<sheet display="true">
-			<description>You can see in dim light up to 2 miles.</description>
+			<description>You can see in total darkness up to 2 miles.</description>
 		</sheet>
 	</element>
 
@@ -534,11 +572,13 @@
 		<description>
 			<p>Stop and smell the roses, what are you rushing for? Your death?</p>
 			<p>When rolling a perception check based on scent, you may add your proficiency bonus, and intelligence modifier to the roll.</p>
+			<p>If you are detecting poisons, also roll with advantage.</p>
 		</description>
 		<sheet display="true">
-			<description>+{{nox-smell:bonus}} to perception checks based on scent.</description>
+			<description>+{{nox-smell:bonus}} to perception checks based on scent, at advantage if also dealing with poisons.</description>
 		</sheet>
 		<rules>
+			<stat name="nox-smell:bonus" value="2" />
 			<stat name="nox-smell:bonus" value="proficiency" />
 			<stat name="nox-smell:bonus" value="intelligence:modifier" />
 		</rules>
@@ -599,7 +639,7 @@
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
 				<li>Abacus</li>
-				<li>One Set of Artisan Tools</li>
+				<li>Versatile Toolkit</li>
 			</ul>
 		</description>
 		<sheet display="false" />
@@ -613,12 +653,13 @@
 			<stat name="dexterity" value="-1" />
 			<stat name="arcana:misc" value="2" bonus="add" />
 			<stat name="history:misc" value="2" bonus="add" />
-			<stat name="investigation:misc" value="1" bonus="add" />
+			<stat name="investigation:misc" value="2" bonus="add" />
 			<stat name="insight:misc" value="-1" bonus="add" />
 			<stat name="perception:misc" value="-2" bonus="add" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_TINKER" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_SWEETHEART" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_ITCH" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_NERD" />
 			<select type="Proficiency" name="Artisan Tool, Valkyrie" supports="Creative Tools" />
 		</rules>
 	</element>
@@ -648,11 +689,10 @@
 		<supports>Creative Tools</supports>
 	</append>
 
-	<element name="Tinker" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_TINKER"> <!--IMPTAG UNFINISHED. TAKE INSPIRATION FROM ARTIFICER FOR WHAT TO CREATE-->
+	<element name="Tinker" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_TINKER"> <!--IMPTAG split into Invention and The Knack-->
 		<description>
 			<p>Valk is the god of creation and ingenuity, and you aspire to emulate his creative spirit.</p>
 			<p>You can create devices and contraptions with remarkable ability using artisan tools. Can be situational and use materials from the environment, or can be more elaborate and worked on over time.</p>
-			<p>It is once said that a powerful Valkyrie that was a part of a caravan made a bridge from the trees around a river before the wagon could reach the other side.</p>
 		</description>
 		<sheet display="true">
 			<description>You can create devices and contraptions using artisan tools. Either situationaly or recreationally.</description>
@@ -666,6 +706,16 @@
 		</description>
 		<sheet display="true">
 			<description>Disadvantage on all insight checks against those born under Alacrity</description>
+		</sheet>
+	</element>
+
+	<element name="Answer Sheet" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_VALK_NERD">
+		<description>
+			<p>Castorians are good listeners but maybe not the best learners. Perhaps it is best to slip them a little help.</p>
+			<p>When rolling persuasion against a Castorian, you have advantage.</p>
+		</description>
+		<sheet display="true">
+			<description>Roll persuasion checks against Castorians at advantage.</description>
 		</sheet>
 	</element>
 

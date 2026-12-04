@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.002">
+		<update version="0.352.003">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-weapons.xml" />
 		</update>
 	</info>
@@ -10,10 +10,15 @@
 	
 	<!-- simple -->
 
+	<element name="Workout Equipment" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM">
+		<supports>ID_KWJ_JGC_WEAPON_CABER, ID_KWJ_JGC_WEAPON_KETTLE_BELL</supports>
+		<sheet alt="Gym Equipment" />
+	</element>
+	
 	<element name="Caber" type="Weapon" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_WEAPON_CABER">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
-			<p>A caber is a long 20 foot pole used in competitions. The goal is to toss it straight and flip it completely over.</p>
+			<p>A caber is a long 20 foot pole used in competitions. The goal is to toss it straight and flip it completely over. It is too difficult to wield as a melee weapon in combat, must be thrown.</p>
 		</description>
 		<setters>
 			<set name="category">Weapons</set>
@@ -29,6 +34,46 @@
 		<supports>ID_KWJ_JGC_WEAPON_CABER</supports>
 		<sheet alt="Caber" />
 	</element>
+
+	<element name="Kettle Bell" type="Weapon" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_WEAPON_KETTLE_BELL">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_GROUP_CLUBS</supports>
+		<description>
+			<p>A kettle bell is a weight with a handle, typically used for exercise and training.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="cost" currency="sp">1</set>
+			<set name="weight" lb="20">20 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="damage" type="bludgeoning">1d6</set>
+			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL</set>
+		</setters>
+	</element>
+	<element name="Kettle Bell Proficiency" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL">
+		<supports>ID_KWJ_JGC_WEAPON_KETTLE_BELL</supports>
+		<sheet alt="Kettle Bell" />
+	</element>
+
+	<element name="Greatestsword" type="Weapon" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_WEAPON_GREATEST_SWORD">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
+		<description>
+			<p>Castorians are known for their weapons requireing immense strength and weight to wield effectively.</p>
+			<p>This sword is no exception; it looks more like a fridge than a sword. Could probably be used as some form of cover by a lesser being.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="200">200 lb.</set><!--BALTAG Check with jerry on weight -->
+			<set name="slot">twohand</set>
+			<set name="damage" type="bludgeoning">1d12</set><!--BALTAG Greatsword deals 2d6, greatclub deals 1d8.-->
+			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GREATEST_SWORD</set>
+		</setters>
+	</element>
+	<element name="Greatestsword Proficiency" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GREATEST_SWORD">
+		<supports>ID_KWJ_JGC_WEAPON_GREATEST_SWORD</supports>
+		<sheet alt="Greatestsword" />
+	</element>
+	
 
 	<!--
 	<element name="Club" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_CLUB">
