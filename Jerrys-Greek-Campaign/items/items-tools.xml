@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.003">
+		<update version="0.352.004">
 			<file name="items-tools.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-tools.xml" />
 		</update>
 	</info>

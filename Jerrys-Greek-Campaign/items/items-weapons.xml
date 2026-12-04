@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.003">
+		<update version="0.352.004">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-weapons.xml" />
 		</update>
 	</info>
@@ -10,7 +10,7 @@
 	
 	<!-- simple -->
 
-	<element name="Workout Equipment" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM">
+	<element name="Workout Equipment (Gym)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM">
 		<supports>ID_KWJ_JGC_WEAPON_CABER, ID_KWJ_JGC_WEAPON_KETTLE_BELL</supports>
 		<sheet alt="Gym Equipment" />
 	</element>
@@ -30,7 +30,7 @@
 			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_CABER</set>
 		</setters>
 	</element>
-	<element name="Caber Proficiency" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_CABER">
+	<element name="Weapon Proficiency (Caber)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_CABER">
 		<supports>ID_KWJ_JGC_WEAPON_CABER</supports>
 		<sheet alt="Caber" />
 	</element>
@@ -49,7 +49,7 @@
 			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL</set>
 		</setters>
 	</element>
-	<element name="Kettle Bell Proficiency" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL">
+	<element name="Weapon Proficiency (Kettle Bell)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL">
 		<supports>ID_KWJ_JGC_WEAPON_KETTLE_BELL</supports>
 		<sheet alt="Kettle Bell" />
 	</element>
@@ -69,7 +69,7 @@
 			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GREATEST_SWORD</set>
 		</setters>
 	</element>
-	<element name="Greatestsword Proficiency" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GREATEST_SWORD">
+	<element name="Weapon Proficiency (Greatestsword)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GREATEST_SWORD">
 		<supports>ID_KWJ_JGC_WEAPON_GREATEST_SWORD</supports>
 		<sheet alt="Greatestsword" />
 	</element>
