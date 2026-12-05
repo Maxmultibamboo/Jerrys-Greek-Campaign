@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.004">
+		<update version="0.352.010">
 			<file name="items-gear.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-gear.xml" />
 		</update>
 	</info>
@@ -55,7 +55,7 @@
 
 	<element name="Code of Nemera's Edicts" type="Item" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ITEM_BOOK_NEMERA">
 		<description>
-			<p><b>Code of Nemera's Edicts Vol. 3</b></p>
+			<p><b>Code of Nemera's Edicts Vol. 6</b></p>
 			<p>The Code of Nemera's Edicts (Often abbreviated as CNE) is a comprehensive guide to the laws and regulations established by Nemera, the goddess of justice. In the absence of the ability to directly consult with Nemera, the CNE serves as the absolute authority on matters of justice and morality for all Nemerians.</p>
 			<p>Players reading from the CNE should ask their DM for the contents that they read, as not all volumes contain the same information.</p>
 		</description>

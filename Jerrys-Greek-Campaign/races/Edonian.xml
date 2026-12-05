@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.009">
+		<update version="0.352.010">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -412,6 +412,23 @@
 			<h6>Penalties:</h6>
 			<ul><li>-4 Insight</li></ul>
 
+			<h1>Starting Stats</h1>
+			<p>System used should be point buy. These are the minimum stats you must have before using the rest of your points:</p>
+			<table class="race-features">
+				<thead>
+					<tr><td>Strength</td><td>Dexterity</td><td>Constitution</td><td>Intelligence</td><td>Wisdom</td><td>Charisma</td></tr>
+				</thead>
+				<tr>
+					<td>18</td> <!--IMPTAG Leave until Jerry has a brain.-->
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+				</tr>
+			</table>
+			<p>If the following stats do not leave you with 8 points remaining, contact your DM.</p>
+
 			<h2>Equipment</h2>
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
@@ -526,7 +543,7 @@
 			<h2>Equipment</h2>
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
-				<li>Herbalist's Kit</li>
+				<li>(a) Herbalist's Kit or (b) Alchemist's Supplies</li>
 			</ul>
 		</description>
 		<sheet display="false" />
@@ -544,7 +561,7 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
-			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" /><!--BALTAG Might be redundant.-->
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 		</rules>
 	</element>
 
@@ -881,14 +898,14 @@
 		<description>
 			<p>You're not just fast, you're the fastest around for<b>--</b>--</p>
 			<p>--<b>--</b>The next 15 miles, and yes that other guy says hello.</p>
-			<p>You need to use and prove your worth for being fast. You must deliver a message, dash during a combat, or win a race against someone/thing once per day or suffer 1 level of exhaustion. Exhaustion does not clear on rest. (Opponent does not need to be on foot nor sentient)</p> <!--IMPTAG Check with Jerry on if they can race the sunrise or the sunset.-->
+			<p>You need to use and prove your worth for being fast. You must deliver a message, dash during a combat, or win a race against someone/thing once per day or suffer 1 level of exhaustion. Exhaustion does not clear on rest. (Opponent does not need to be on foot nor sentient)</p> <!--IMPTAG Add exersize thing. Can sprint in circles at full speed around camp if need be. Ideally re-work into something that can be done in a cage-->
 		</description>
 		<sheet display="true">
 			<description>You must prove your speed 1/day or +1 exhaustion. Exhaustion does not clear on rest.</description>
 		</sheet>
 	</element>
 
-	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_FEMALE"> <!--IMPTAG Need to finish-->
+	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_FEMALE">
 		<supports>Alacrian</supports>
 		<description>
 			<p>Female's are yellow-ish furred people resembling humanoid Foxes.</p>
@@ -900,7 +917,7 @@
 			<h2>Equipment</h2>
 			<p>You start with the following equipment, in addition to the equipment granted by your class and background:</p>
 			<ul>
-				<li>Alacrian Jewelry</li>
+				<li>Alacrian Jewelry</li> <!--IMPTAG Need to remove this item, can have it but make females not require it-->
 				<li>(a) Weaver's Tools, (B) Cobbler's Tools, or (C) Cook's Utensils</li>
 			</ul>
 		</description>
@@ -915,17 +932,17 @@
 		</rules>
 	</element>
 	
-	<element name="Flibbertigibbet" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ALACRITY_FEMALE_GOSSIP"> <!--IMPTAG Possible names: Nattering Nora, Talebearer, Scandalmonger, Gossiping Gwen, Blatherskite-->
+	<element name="Gossipmonger" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ALACRITY_FEMALE_GOSSIP">
 		<description>
 			<p>You're a natural gossip, and an avid trader of secrets. Spilling tea is like a second language to you.</p>
-			<p>You must tune into or talk on the Wives' Tale once per day or suffer 1 level of exhaustion. Exhaustion does not clear on rest.</p>
+			<p>You must tune into or talk on The Chatter once per day or suffer 1 level of exhaustion. Exhaustion does not clear on rest.</p>
 		</description>
 		<sheet display="true">
-			<description>Tune into or talk on the Wives' Tale 1/day or suffer +1 exhaustion. Exhaustion does not clear on rest.</description>
+			<description>Tune into or talk on The Chatter 1/day or suffer +1 exhaustion. Exhaustion does not clear on rest.</description>
 		</sheet>
 	</element>
 
-	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_SONGBIRD"> <!--IMPTAG Need to finish-->
+	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_SONGBIRD">
 		<supports>Alacrian</supports>
 		<description>
 			<p>Songbirds are extremely rare, taking after the performing aspect of Alacrity. Accuretely able to add to songs ad-hoc.</p>
@@ -949,7 +966,7 @@
 		<rules>
 			<stat name="charisma" value="1" />
 			<stat name="performance:misc" value="4" bonus="add" />
-			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_MUSICAL_INSTRUMENT" /> <!--IMPTAG Check that this correctly reflects on the character sheet-->
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_MUSICAL_INSTRUMENT" />
 			<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_SONGBIRD_PERFORMANCE" />
 			<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_SONGBIRD_OMNIMUSICA" />
 		</rules>
@@ -969,7 +986,7 @@
 		<description>
 			<p>Being borne of the musical humor of Alacrity herself, you possess an innate sense of how to enhance any performance.</p>
 			<p>Sometimes this manifests as able to sing the words to a song you've never heard before, add youself to a dance number without studying it first, or improvise new harmonies on the spot.</p>
-			<p>This ability is not a knowledge or information. It is a instinct, one that you do not fully understand yourself.</p> <!--IMPTAG Check that this correctly reflects the lore.-->
+			<p>This ability is not a knowledge or information. It is a instinct, one that you do not fully understand yourself.</p>
 		</description>
 		<sheet display="true">
 			<description>You inately know exactly how to enhance any performance.</description>
@@ -991,8 +1008,8 @@
 			<ul>
 				<li>Code of Nemera's Edicts</li>
 				<li>Scale, Merchant's</li>
-				<li>Manacles</li> <!--BALTAG Check if overpowered to award-->
-				<li>Lock</li> <!--BALTAG Check if overpowered to award-->
+				<li>Manacles</li>
+				<li>Lock</li>
 			</ul>
 		</description>
 		<sheet display="false" />
@@ -1000,10 +1017,11 @@
 			<set name="height" modifier="2d10">5'3"</set>
 			<set name="weight" modifier="1d4">110 lb.</set>
 			<set name="eyes">gray</set>
-			<set name="hair">gray</set> <!--IMPTAG Check that this correctly inputs to the character sheet.-->
+			<set name="hair">gray</set> <!--IMPTAG This does not correctly output but will be abandoned in place.-->
 		</setters>
 		<rules>
 			<stat name="charisma" value="-2" />
+			<stat name="strength" value="2" />
 			<stat name="insight:misc" value="4" bonus="add" />
 			<stat name="investigation:misc" value="3" bonus="add" />
 			<stat name="persuasion:misc" value="3" bonus="add" />
@@ -1013,7 +1031,7 @@
 		</rules>
 	</element>
 
-	<element name="Monochrome" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NEMEBW"> <!--IMPTAG Jerry said truesight but IDK if he actually knew how OP truesight is...-->
+	<element name="Monochrome" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NEMEBW"> <!--IMPTAG 15 seconds per level?-->
 		<description>
 			<p>There are two sides to the world: right and wrong. You are either with the law or against it, to suggest otherwise is to let the guilty go free.</p>
 			<p>Due to your unique affinity and knowledge of justice; you see the world in black and white.</p>
