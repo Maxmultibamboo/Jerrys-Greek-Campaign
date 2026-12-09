@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.010">
+		<update version="0.36.000">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V0.352.009</h4>
+			<h4>V0.36.000</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -560,19 +560,41 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_DREAM" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SPITTER" level="3" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 		</rules>
+	</element>
+
+	<element name="Fangs of the Inevitable" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NOX_SPITTER" >
+		<description>
+			<p><i>"Death is the final chapter, and it will be written in blood if it needs to be."</i></p>
+			<p>Starting at the third level, you gain the ability to use the poison you have digested over your lifetime. Using a bonus action, once per day, you may lick your weapon to apply venom. Weapons with venom applied to them deal 2d4 poison damage for 1 minute.</p>
+			<p class="indent">
+				<b><i>At Higher Levels.</i></b> At 5th level your venom deals 2d6 poison damage.</p>
+			<p class="indent">At 8th level you may lick twice per day.</p>
+			<p class="indent">At 12th level your venom deals 3d8 poison damage.</p>
+			<p class="indent">At 15th level you may lick 4 times per day.</p>
+			<p class="indent">At 20th level you may lick 5 times per day. Your venom deals 5d10 poison damage.</p>
+		</description>
+		<sheet display="true" usage="1/Day" action="Bonus Action">
+			<description>Lick your weapon to add 2d4 poison damage.</description>
+			<description level="5">Lick your weapon to add 2d6 poison damage.</description>
+			<description level="8" usage="2/Day">Lick your weapon to add 2d6 poison damage.</description>
+			<description level="12" usage="2/Day">Lick your weapon to add 3d8 poison damage.</description>
+			<description level="15" usage="4/Day">Lick your weapon to add 3d8 poison damage.</description>
+			<description level="20" usage="5/Day">Lick your weapon to add 5d10 poison damage.</description>
+		</sheet>
 	</element>
 
 	<element name="Noxernal Sight" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NOXSIGHT">
 		<description>
 			<p><i>"Most people see darkness as the absence of light, however Nocturi know better."</i></p>
 			<p>Due to their connection to the darkness itself, Nocturi possess permanent dark vision that is treated as normal vision. To them, the night is their day.</p>
-			<p>You can see in total darkness using outdoors visibility rules (2 miles in any direction unless blocked)</p>
+			<p>You can see in total darkness using modified outdoor visibility rules (1 mile in any direction unless blocked)</p>
 		</description>
 		<sheet display="true">
-			<description>You can see in total darkness up to 2 miles.</description>
+			<description>You can see in total darkness up to 1 mile.</description>
 		</sheet>
 	</element>
 
@@ -783,6 +805,7 @@
 			<p>High charisma scores for both, Higher wisdom for Female coded Alacrians, with higher Dexterity for Male coded Alacrians</p>
 			<h4>Negatives</h4>
 			<p> Negative to stealth. VERY social creatures.</p>
+			<p>WARNING!!! MORE NEGATIVES TO COME!!!</p> <!--ALPHATAG This is to be removed on release of 1.0.0-->
 			<h6>Penalties:</h6>
 			<ul>
 				<li>-2 Stealth</li>
@@ -876,7 +899,6 @@
 			<set name="gender">Male</set>
 		</setters>
 		<rules>
-			<stat name="innate speed" value="60" bonus="base" />
 			<stat name="dexterity" value="1" />
 			<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_MALE_HYPER" />
 			<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_MALE_RACECAR" />
@@ -892,6 +914,9 @@
 			<description>You can take an additional bonus action on each of your turns. This action can only be used to take the Dash or Disengage action.
 			When you take the Dash action with any action, you must use all your movement for that turn.</description>
 		</sheet>
+		<rules>
+			<stat name="innate speed" value="60" bonus="base" />
+		</rules>
 	</element>
 
 	<element name="Speed Junkie" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_ALACRITY_MALE_RACECAR">
@@ -945,7 +970,7 @@
 	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY_SONGBIRD">
 		<supports>Alacrian</supports>
 		<description>
-			<p>Songbirds are extremely rare, taking after the performing aspect of Alacrity. Accuretely able to add to songs ad-hoc.</p>
+			<p>Songbirds are extremely rare, taking after the performing aspect of Alacrity. It is novel for songbirds to be born, and so when one is, everyone eagerly awaits what genre of music they will create. They are able to accuretely to add to songs ad-hoc.</p>
 			<h4>Positives</h4>
 			<p>Performance bonuses, Higher charisma.</p>
 			<h4>Negatives</h4>
@@ -1064,11 +1089,51 @@
 		</sheet>
 	</element>
 
-	<!--Mixed!!!-->
+	<!--Mixed!!!
+	Half breed!!!!! Making this comment box super long so that i can see it when scrolling super fast. Gonna be a lot of comments in this section as it relates to the others-
+	so i need some large space marked off so i know where i am/where to go.-->
 	<element name="Half-Breed" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_HALF_BREED">
 		<supports>Edonian</supports>
 		<description>
-			<p>Description</p>
+			<p>You are the offspring of two different divine lineages, possibly inheriting traits from both.</p>
+			<h2>How to create:</h2>
+			<ul>
+				<li>Choose the lineage you inherit from both parents.</li>
+				<li>Contact your DM.</li>
+				<ul>
+					<li>Get 4d6, make sure to keep them separate or mark them in some way. (i.e. 1 green, 1 blue, 1 red, 1 yellow)</li>
+					<li>Roll 4d6 to determine the traits you have from your Father.</li>
+					<li>Roll 4d6 to determine the traits you have from your Mother.</li>
+					<li>Depending on your rolls your DM will determine which traits you get.</li>
+				</ul>
+				<li>If your DnD game does not have a DM:</li>
+				<ul>
+					<li>Cry about it.</li>
+					<li>Roll the dice mentioned in the section above.</li>
+					<li>Refer to the table below.</li>
+				</ul>
+			</ul>
+			<p class="indent">Note: You are choosing the trait set that you inherit, not what your parents actually are. e.g., if your father is a female type Alacrian, you can still inherit the traits of the male Trimorph.</p>
+
+			<h4>Trait Table</h4>
+			<p>This trait table is per parent, once you get done with the first one roll the dice for the second parent.</p>
+			<table class="race-features">
+				<thead>
+					<tr><td>Result</td><td>1stD6</td><td>2ndD6</td><td>3rdD6</td><td>4thD6</td></tr>
+				</thead>
+				<tr><td>1</td><td>Nothing</td><td>Positive 2</td><td>Nothing</td><td>Nothing</td></tr>
+				<tr><td>2</td><td>Nothing</td><td>Positive 2</td><td>Negative 1</td><td>Nothing</td></tr>
+				<tr><td>3</td><td>Nothing</td><td>Nothing</td><td>Negative 1</td><td>Negative 2</td></tr>
+				<tr><td>4</td><td>Nothing</td><td>Nothing</td><td>Negative 1</td><td>Negative 2</td></tr>
+				<tr><td>5</td><td>Positive 1</td><td>Nothing</td><td>Nothing</td><td>Negative 2</td></tr>
+				<tr><td>6</td><td>Positive 1</td><td>Nothing</td><td>Nothing</td><td>Nothing</td></tr>
+			</table>
+			<p>After rolling for both parents:</p>
+			<ul>
+				<li>If your character has no positive traits and all negative traits, they are stillborn. Roll a new character.</li>
+				<li>If your character has all positive traits and no negative traits, re-roll your negative traits.</li>
+			</ul>
+			
 		</description>
 		<sheet display="false" />
 		<setters>
@@ -1085,53 +1150,229 @@
 	<element name="Mother" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_MOTHER">
 		<sheet display="false" />
 		<rules>
-			<select type="Race Variant" name="Mother" supports="Edonian_Mix" />
+			<select type="Race Variant" name="Mother" optional="false" supports="Edonian_Mix" />
 		</rules>
 	</element>
 	<element name="Father" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_FATHER">
 		<sheet display="false" />
 		<rules>
-			<select type="Race Variant" name="Father" supports="Edonian_Mix" number="2"/> <!--Test to see what happens on multi-selection-->
+			<select type="Race Variant" name="Father" optional="false" supports="Edonian_Mix" />
+			<!--When you add number="2", it pops up 2 separate selection dropdowns with the same options, not a single pick 2 dropdown-->
 		</rules>
 	</element>
 
+	
+	
+	
 	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE">
 		<supports>Edonian_Mix</supports>
 		<description>
-			<p>Placeholder Text</p>
+			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the female trimorph of Alacrians reguardless of your actual gender.</p>
+			<!--Named Gender because the dropdown selector says literally "Gender"-->
+			<p>WARNING!!! UNFINISHED!!!</p> <!--ALPHATAG this is to be removed on release of 1.0.0-->
 		</description>
 		<sheet display="false" />
 		<rules>
-			<select type="Racial Trait" name="Alacrity Positive 1" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1"/>
-			<select type="Racial Trait" name="Alacrity Positive 2" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P2"/>
-			<select type="Racial Trait" name="Alacrity Negative 1" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N1"/>
-			<select type="Racial Trait" name="Alacrity Negative 2" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N2"/>
+			<select type="Racial Trait" name="Alacrity Positive 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1"/>
+			<select type="Racial Trait" name="Alacrity Positive 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_P2"/>
+			<select type="Racial Trait" name="Alacrity Negative 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N1"/>
+			<select type="Racial Trait" name="Alacrity Negative 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_FEMALE_N2"/>
 		</rules>
 	</element>
-		<element name="Wive's Tale" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1">
+	
+		<element name="The Chatter" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_P1">
 			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1</supports>
 			<description>
-				<p>You have access to the the wive's tale.</p>
-				<p>The wive's tale is an ability to tune into a wide network of other Alacrians across the entirety of Eden.</p>
+				<p>You have access to The Chatter.</p>
+				<p>The Chatter is an ability to tune into a wide network of other Alacrians across the entirety of Eden.</p>
 			</description>
-			<sheet display="true" />
-			<description>You have access to the wive's tale</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Language" id="ID_KWJ_JGC_LANGUAGE_WIVES_TALE" />
+			</rules>
 		</element>
+	
 		<element name="Alacrian Poise" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_P2">
 			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P2</supports>
 			<description>
-				<p>You have gained the good understanding and determination of Avedere's children.</p>
+				<p>You have gained the good understanding and determination of Alacrity's children.</p>
 				<p><b>You gain:</b></p>
-				<li>2 Charisma</li>
-				<li>2 Wisdom</li>
-				<li>1 Dexterity</li>
+				<ul>
+					<li>2 Charisma</li>
+					<li>2 Wisdom</li>
+					<li>1 Dexterity</li>
+				</ul>
 			</description>
-			<sheet display="true" />
+			<sheet display="false" />
 				<rules>
 					<stat name="charisma" value="2" />
 					<stat name="wisdom" value="2" />
 					<stat name="dexterity" value="1" />
 				</rules>
+		</element>
+	
+		<element name="Gossip Monger" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_N1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_N1</supports>
+			<description>
+				<p>You have the need to access The Chatter, an addiction with withdrawl symptoms.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_FEMALE_GOSSIP" />
+			</rules>
+		</element>
+	
+		<element name="Chatterbox" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE_N2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_N2</supports>
+			<description>
+				<p>You have a loud voice and talk constantly, making it difficult to remain in stealth.</p>
+				<p>-2 to Stealth</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="stealth:misc" value="-2" bonus="add" />
+			</rules>
+		</element>
+	
+	
+	
+	
+	<element name="Alacrian Male" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the male trimorph of Alacrians reguardless of your actual gender.</p>
+			<!--Named Gender because the dropdown selector says literally "Gender"-->
+			<p>WARNING!!! UNFINISHED!!!</p> <!--ALPHATAG this is to be removed on release of 1.0.0-->
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Alacrity Positive 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_MALE_P1"/>
+			<select type="Racial Trait" name="Alacrity Positive 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_MALE_P2"/>
+			<select type="Racial Trait" name="Alacrity Negative 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_MALE_N1"/>
+			<select type="Racial Trait" name="Alacrity Negative 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_MALE_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Hyper" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE_P1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_MALE_P1</supports>
+			<description>
+				<p>You have the trait "Hyper Action".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_MALE_HYPER" />
+			</rules>
+		</element>
+	
+		<element name="Alacrian Grace" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE_P2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_MALE_P2</supports>
+			<description>
+				<p>You have gained the quick wits and feet of Alacrity's children.</p>
+				<p><b>You gain:</b></p>
+				<ul>
+					<li>2 Charisma</li>
+					<li>1 Wisdom</li>
+					<li>2 Dexterity</li>
+				</ul>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="charisma" value="2" />
+				<stat name="wisdom" value="1" />
+				<stat name="dexterity" value="2" />
+			</rules>
+		</element>
+	
+		<element name="Speed Freak" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE_N1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_MALE_N1</supports>
+			<description>
+				<p>You have addiction to speed and the trait "Speed Junkie".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_MALE_RACECAR" />
+			</rules>
+		</element>
+	
+		<element name="Can't Stop Won't Stop" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE_N2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_MALE_N2</supports>
+			<description>
+				<p>You cannot hold still even when hiding.</p>
+				<p>-2 to Stealth.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="stealth:misc" value="-2" bonus="add" />
+			</rules>
+		</element>
+	
+	
+	
+	
+	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the songbird trimorph of Alacrians reguardless of your actual gender.</p>
+			<!--Named Gender because the dropdown selector says literally "Gender"-->
+			<p>WARNING!!! UNFINISHED!!!</p> <!--ALPHATAG this is to be removed on release of 1.0.0-->
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Alacrity Positive 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1"/>
+			<select type="Racial Trait" name="Alacrity Positive 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2"/>
+			<select type="Racial Trait" name="Alacrity Negative 1" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1"/>
+			<select type="Racial Trait" name="Alacrity Negative 2" optional="true" supports="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Performing Arts" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1</supports>
+			<description>
+				<p>You are a master performer, and as such you can perform.</p>
+				<p>+1 Charisma</p>
+				<p>+4 Performance</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="charisma" value="1" />
+				<stat name="performance:misc" value="4" bonus="add" />
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_SONGBIRD_PERFORMANCE" />
+			</rules>
+		</element>
+	
+		<element name="Musical Genius" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2</supports>
+			<description>
+				<p>You are a part of music itself, you have the trait "Automousa" and proficiency with any musical instrument.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_MUSICAL_INSTRUMENT" />
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_SONGBIRD_OMNIMUSICA" />
+			</rules>
+		</element>
+	
+		<element name="What's that humming?" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1">
+			<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1</supports>
+			<description>
+				<p>The music in your head is irresistable to hum along to.</p>
+				<p>-2 to Stealth.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="stealth:misc" value="-2" bonus="add" />
+			</rules>
+		</element>
+	
+		<element name="Rockstar Syndrome" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2">
+			<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2</supports>
+			<description>
+				<p>You feel the need to show the world your art. Gain the trait "Musical Luminary".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_KWJ_JGC_ALACRITY_SONGBIRD_PERFORMANCE" />
+			</rules>
 		</element>
 
 	<!--Dev Items-->

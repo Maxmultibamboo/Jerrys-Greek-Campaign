@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.002">
+		<update version="0.352.011">
 			<file name="source.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/source.xml" />
 		</update>
 	</info>
@@ -15,7 +15,8 @@
 			<p>The God's mentor them, raise them in communities, and live happily alongside their patrons.</p>
 			<p>At the time of the start of the game, All of you will be young adults, finishing up your general education and moving on to either specialized education according to your god, or according to whatever path you find the most interesting. </p>
 			<p>(i.e. you would like to be a winemaker so you go learn how to do that, or you choose to be a musician or some shit)</p>
-			]]>
+			<p></p><p>This is unfinished and is still in active development! New changes will be added periodically.</p>
+			]]> <!--BETATAG Remove on release of 2.1.0-->
 		</description>
 		<setters>
 			<set name="abbreviation">JGC</set>
