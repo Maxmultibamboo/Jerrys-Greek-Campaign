@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="1.00.001">
+		<update version="1.00.002">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V1.00.001</h4>
+			<h4>V1.00.002</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -559,7 +559,7 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SPITTER" level="3" />
-			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISTS_KIT" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 		</rules>
 	</element>
@@ -1716,7 +1716,7 @@
 			<rules>
 				<grant type="Vision" id="ID_KW_JGC_VISION_NOXSIGHT" />
 				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SMELL" />
-				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISTS_KIT" />
 				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 			</rules>
 		</element>
@@ -1897,16 +1897,6 @@
 		</element>
 	
 	<!--Dev Items-->
-
-	<element name="Nothing" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VOID_ALL">
-		<!--this is a placeholder element for the player so that they can select "Nothing" with no impact to the character-->
-		<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1, ID_HALF_LINEAGE_ALACRITY_FEMALE_P2, ID_HALF_LINEAGE_ALACRITY_FEMALE_N1, ID_HALF_LINEAGE_ALACRITY_FEMALE_N2, ID_HALF_LINEAGE_ALACRITY_MALE_P1, ID_HALF_LINEAGE_ALACRITY_MALE_P2, ID_HALF_LINEAGE_ALACRITY_MALE_N1, ID_HALF_LINEAGE_ALACRITY_MALE_N2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2, ID_HALF_LINEAGE_BANTH_P1, ID_HALF_LINEAGE_BANTH_P2, ID_HALF_LINEAGE_BANTH_N1, ID_HALF_LINEAGE_BANTH_N2, ID_HALF_LINEAGE_AVADERE_P1, ID_HALF_LINEAGE_AVADERE_P2, ID_HALF_LINEAGE_AVADERE_N1, ID_HALF_LINEAGE_AVADERE_N2, ID_HALF_LINEAGE_ZOORE_P1, ID_HALF_LINEAGE_ZOORE_P2, ID_HALF_LINEAGE_ZOORE_N1, ID_HALF_LINEAGE_ZOORE_N2, ID_HALF_LINEAGE_CASTOR_P1, ID_HALF_LINEAGE_CASTOR_P2, ID_HALF_LINEAGE_CASTOR_N1, ID_HALF_LINEAGE_CASTOR_N2, ID_HALF_LINEAGE_NOX_P1, ID_HALF_LINEAGE_NOX_P2, ID_HALF_LINEAGE_NOX_N1, ID_HALF_LINEAGE_NOX_N2, ID_HALF_LINEAGE_VALK_P1, ID_HALF_LINEAGE_VALK_P2, ID_HALF_LINEAGE_VALK_N1, ID_HALF_LINEAGE_VALK_N2, ID_HALF_LINEAGE_NEMERA_P1, ID_HALF_LINEAGE_NEMERA_P2, ID_HALF_LINEAGE_NEMERA_N1, ID_HALF_LINEAGE_NEMERA_N2</supports>
-		<description>
-			<!--You could put anything here and it doesn't matter-->
-			<p>Nothing to see here.</p>
-		</description>
-		<sheet display="false" />
-	</element>
 	
 	<element name="Voidian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_VOID">
 		<supports>Null</supports>
