@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.352.004">
+		<update version="0.36.001">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-weapons.xml" />
 		</update>
 	</info>
@@ -10,7 +10,7 @@
 	
 	<!-- simple -->
 
-	<element name="Workout Equipment (Gym)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM">
+	<element name="Weapon Proficiency (Gym)" type="Proficiency" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM"> <!--IMPTAG Check if this displays correctly.-->
 		<supports>ID_KWJ_JGC_WEAPON_CABER, ID_KWJ_JGC_WEAPON_KETTLE_BELL</supports>
 		<sheet alt="Gym Equipment" />
 	</element>

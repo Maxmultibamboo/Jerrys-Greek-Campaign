@@ -97,7 +97,6 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEALER" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_CONCORD_GRAPES" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_GOAD_GETTER" />
-			<!--60 ft Goad Getter 3 at a time 2/LR; LVL 8 "or" you draw aggro from 3 enemies;LVL 10 is 3/LR. Grapes is 1/LR summon wineskin heals 3 charges at 1d6+CON-->
 		</rules>
 	</element>
 	
@@ -179,7 +178,6 @@
 
 			<stat name="ac:drunken stooper:display" value="ac:drunken stooper" />
 			<stat name="ac:drunken stooper:display" value="ac:calculation" />
-			
 
 			<stat name="ac:misc" value="ac:drunken stooper" bonus="bonus" equipped="[armor:none]" alt="Winaholic (Banthian)" /> <!--This impliments the armor benefit. Check first if AC is wrong-->
 		</rules>
@@ -1375,8 +1373,549 @@
 			</rules>
 		</element>
 
+	
+	
+	
+	<element name="Banthian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Banthian. Their party-like attitude rubbed off on you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Banth Positive 1" optional="true" supports="ID_HALF_LINEAGE_BANTH_P1"/>
+			<select type="Racial Trait" name="Banth Positive 2" optional="true" supports="ID_HALF_LINEAGE_BANTH_P2"/>
+			<select type="Racial Trait" name="Banth Negative 1" optional="true" supports="ID_HALF_LINEAGE_BANTH_N1"/>
+			<select type="Racial Trait" name="Banth Negative 2" optional="true" supports="ID_HALF_LINEAGE_BANTH_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Alcoholism" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH_P1">
+			<supports>ID_HALF_LINEAGE_BANTH_P1</supports>
+			<description>
+				<p>You are a not a simple drunkard but a connoisseur of the finer things in life.</p>
+				<p>+1 Charisma</p>
+				<p>Gain traits "Banthian hospitality" and "Goad-Getter".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="charisma" value="1" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEALER" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_GOAD_GETTER" />
+			</rules>
+		</element>
+	
+		<element name="Party Animal" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH_P2">
+			<supports>ID_HALF_LINEAGE_BANTH_P2</supports>
+			<description>
+				<p>You are the life of the party.</p>
+				<p>+3 Constitution</p>
+				<p>Gain traits "Banthian heartiness" and "Concord Grapes".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="constitution" value="3" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_HEART" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_CONCORD_GRAPES" />
+			</rules>
+		</element>
+	
+		<element name="Alcoholic" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH_N1">
+			<supports>ID_HALF_LINEAGE_BANTH_N1</supports>
+			<description>
+				<p>You are a bit too used to alcohol.</p>
+				<p>Gain trait "Winaholic".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BANTH_ALCOHOLIC" />
+			</rules>
+		</element>
+	
+		<element name="Couch-Potato" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH_N2">
+			<supports>ID_HALF_LINEAGE_BANTH_N2</supports>
+			<description>
+				<p>You shy away from work and exertion of both the mind and body.</p>
+				<p>-2 Intelligence</p>
+				<p>-1 Dexterity</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="intelligence" value="-2" />
+				<stat name="dexterity" value="-1" />
+			</rules>
+		</element>
+	
+	
+	
+	
+	<element name="Avian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was an Avian. Their dexterous nature and minor pranks defined your childhood.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Avian Positive 1" optional="true" supports="ID_HALF_LINEAGE_AVADERE_P1"/>
+			<select type="Racial Trait" name="Avian Positive 2" optional="true" supports="ID_HALF_LINEAGE_AVADERE_P2"/>
+			<select type="Racial Trait" name="Avian Negative 1" optional="true" supports="ID_HALF_LINEAGE_AVADERE_N1"/>
+			<select type="Racial Trait" name="Avian Negative 2" optional="true" supports="ID_HALF_LINEAGE_AVADERE_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Schemer" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE_P1">
+			<supports>ID_HALF_LINEAGE_AVADERE_P1</supports>
+			<description>
+				<p>Your cunning nature and ability to manipulate situations to your advantage can be either silly or sinister. Or both, but it is for a certain flair.</p>
+				<p>+2 Stealth, +2 Sleight of Hand, Proficiency with Thieves' Tools</p>
+				<p>You gain the trait: "Tricks of the Trade"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="stealth:misc" value="2" bonus="add" />
+				<stat name="sleight of hand:misc" value="2" bonus="add" />
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_TRICKSTER" />
+			</rules>
+		</element>
+	
+		<element name="Acrobatic Master" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE_P2">
+			<supports>ID_HALF_LINEAGE_AVADERE_P2</supports>
+			<description>
+				<p>Avians are naturally agile and dexterous, excelling in acrobatic feats like parkour.</p>
+				<p>+2 Dexterity, +3 Acrobatics</p>
+				<p>You gain the traits: "Casual Climb" and "Fleet of Foot".</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="dexterity" value="2" />
+				<stat name="acrobatics:misc" value="3" bonus="add" />
+				<grant type="Racial Trait" id="ID_MOVEMENT_AVADERE_CLIMB" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_JUMP" />
+			</rules>
+		</element>
+	
+		<element name="Shifty Individual" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE_N1">
+			<supports>ID_HALF_LINEAGE_AVADERE_N1</supports>
+			<description>
+				<p>You just seem like a shady character, always keeping your cards close to your vest.</p>
+				<p>-2 Strength</p>
+				<p>-3 Persuasion</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="strength" value="-2" />
+				<stat name="persuasion:misc" value="-3" bonus="add" />
+			</rules>
+		</element>
+	
+		<element name="Kleptomaniac" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE_N2">
+			<supports>ID_HALF_LINEAGE_AVADERE_N2</supports>
+			<description>
+				<p>You were raised stealing things you didn't need. At this point it's a necessity.</p>
+				<p>You gain the trait: "Kleptosteresis"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AVADERE_WITHDRAW" />
+			</rules>
+		</element>
+
+
+
+
+	<element name="Zoorian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Zoorian. Nature is a part of your heritage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Zoorian Positive 1" optional="true" supports="ID_HALF_LINEAGE_ZOORE_P1"/>
+			<select type="Racial Trait" name="Zoorian Positive 2" optional="true" supports="ID_HALF_LINEAGE_ZOORE_P2"/>
+			<select type="Racial Trait" name="Zoorian Negative 1" optional="true" supports="ID_HALF_LINEAGE_ZOORE_N1"/>
+			<select type="Racial Trait" name="Zoorian Negative 2" optional="true" supports="ID_HALF_LINEAGE_ZOORE_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Animal Family" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE_P1">
+			<supports>ID_HALF_LINEAGE_ZOORE_P1</supports>
+			<description>
+				<p>You were raised by animals for a time and have a second family.</p>
+				<p>+1 Athletics, +2 Animal Handling, and +1 Perception</p>
+				<p>Gain the trait: "Everyday Doolittle"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="athletics:misc" value="1" bonus="add" />
+				<stat name="animal handling:misc" value="2" bonus="add" />
+				<stat name="perception:misc" value="1" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOORSPEAK" />
+			</rules>
+		</element>
+	
+		<element name="Monster in everyday clothing" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE_P2">
+			<supports>ID_HALF_LINEAGE_ZOORE_P2</supports>
+			<description>
+				<p>You are used to the ways of nature and the environment itself.</p>
+				<p>+2 Dexterity, +2 Nature, and +2 Survival</p>
+				<p>Gain the trait: "Cryptic"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="dexterity" value="2" />
+				<stat name="nature:misc" value="2" bonus="add" />
+				<stat name="survival:misc" value="2" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_PREDATOR" />
+			</rules>
+		</element>
+	
+		<element name="Hermit Society" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE_N1">
+			<supports>ID_HALF_LINEAGE_ZOORE_N1</supports>
+			<description>
+				<p>You were raised away from cities and don't understand urban ways.</p>
+				<p>-2 Charisma, -1 Intelligence</p>
+				<p>Gain the trait: "The Forest Doesn't Lie"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="charisma" value="-2" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_TRUST" />
+			</rules>
+		</element>
+	
+		<element name="Allergies" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE_N2">
+			<supports>ID_HALF_LINEAGE_ZOORE_N2</supports>
+			<description>
+				<p>You have an allergy to the city air from your upbringing.</p>
+				<p>-1 Intelligence</p>
+				<p>Gain the trait: "Fresh Air"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="intelligence" value="-1" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_ZOOR_NATURE" />
+			</rules>
+		</element>
+
+
+
+
+	<element name="Castorian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Castorian. You are born to rise up against the odds.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Castorian Positive 1" optional="true" supports="ID_HALF_LINEAGE_CASTOR_P1"/>
+			<select type="Racial Trait" name="Castorian Positive 2" optional="true" supports="ID_HALF_LINEAGE_CASTOR_P2"/>
+			<select type="Racial Trait" name="Castorian Negative 1" optional="true" supports="ID_HALF_LINEAGE_CASTOR_N1"/>
+			<select type="Racial Trait" name="Castorian Negative 2" optional="true" supports="ID_HALF_LINEAGE_CASTOR_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Gym Rat" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR_P1">
+			<supports>ID_HALF_LINEAGE_CASTOR_P1</supports>
+			<description>
+				<p>You have trained in the gym all your life. Competition and sport are your passions.</p>
+				<p>+4 Athletics, +2 Acrobatics</p>
+				<p>Gain proficiency with gym equipment.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="athletics:misc" value="4" bonus="add" />
+				<stat name="acrobatics:misc" value="2" bonus="add" />
+				<grant type="proficiency" id="ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_GYM" />
+			</rules>
+		</element>
+	
+		<element name="Built Body" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR_P2">
+			<supports>ID_HALF_LINEAGE_CASTOR_P2</supports>
+			<description>
+				<p>You have a naturally strong physique from years of training.</p>
+				<p>+6 Strength and +4 Intimidation</p>
+				<p>Gain the trait: "Gunshow"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="strength" value="6" />
+				<stat name="intimidation:misc" value="4" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_GUNSHOW" />
+			</rules>
+		</element>
+	
+		<element name="Sounds about right" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR_N1">
+			<supports>ID_HALF_LINEAGE_CASTOR_N1</supports>
+			<description>
+				<p>Learning was tough for you, whether you know alot or not, you assume the other person probably caught something you missed.</p>
+				<p>-4 Insight</p>
+				<p>Gain the trait: "Musclehead"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="insight:misc" value="-4" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DUMDUM" />
+			</rules>
+		</element>
+	
+		<element name="Its ni youre geans" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR_N2">
+			<supports>ID_HALF_LINEAGE_CASTOR_N2</supports>
+			<description>
+				<p>You have a learning disability, roll from the standard Castorian dysability table.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_CASTOR_DYSABILITY" />
+			</rules>
+		</element>
+
+
+
+
+	<element name="Nocturi" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Nocturi. You are an agent, a representative, of darkness itself.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Nocturi Positive 1" optional="true" supports="ID_HALF_LINEAGE_NOX_P1"/>
+			<select type="Racial Trait" name="Nocturi Positive 2" optional="true" supports="ID_HALF_LINEAGE_NOX_P2"/>
+			<select type="Racial Trait" name="Nocturi Negative 1" optional="true" supports="ID_HALF_LINEAGE_NOX_N1"/>
+			<select type="Racial Trait" name="Nocturi Negative 2" optional="true" supports="ID_HALF_LINEAGE_NOX_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Complimentary to Life" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX_P1">
+			<supports>ID_HALF_LINEAGE_NOX_P1</supports>
+			<description>
+				<p>You have gained the immunity, and affinity for poison.</p>
+				<p>+2 Constitution, Immunity to Poison</p>
+				<p>Gain the trait: "Decay Incarnate"</p>
+				<p>Gain "Fangs of the Inevitable" at level 3</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="constitution" value="2" />
+				<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_EAT" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SPITTER" level="3" />
+			</rules>
+		</element>
+	
+		<element name="Night stalker" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX_P2">
+			<supports>ID_HALF_LINEAGE_NOX_P2</supports>
+			<description>
+				<p>You are comfortable in the dark and have enhanced senses.</p>
+				<p>Gain Noxernal Sight, Proficiency with: Herbalist's Kit and Alchemist's Supplies</p>
+				<p>Gain the trait: "Good nose"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Vision" id="ID_KW_JGC_VISION_NOXSIGHT" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SMELL" />
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALIST_KIT" />
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			</rules>
+		</element>
+	
+		<element name="Dreamer" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX_N1">
+			<supports>ID_HALF_LINEAGE_NOX_N1</supports>
+			<description>
+				<p>Your dreams are powerful and take hold of you.</p>
+				<p>Gain the traits: "Dream walker" and "Narcolepsy"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_DREAM" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
+			</rules>
+		</element>
+	
+		<element name="Blinded by the light" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX_N2"> <!--IMPTAG Should be the same buff/debuff as the noxernal sight?-->
+			<supports>ID_HALF_LINEAGE_NOX_N2</supports>
+			<description>
+				<p>Your sensitive eyes aren't adjusted to the day.</p>
+				<p>Gain the trait: "Photokeratitis"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
+			</rules>
+		</element>
+
+
+
+
+	<element name="Valkyrie" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Valkyrie. You are a child of inovation and invention.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Valkyrie Positive 1" optional="true" supports="ID_HALF_LINEAGE_VALK_P1"/>
+			<select type="Racial Trait" name="Valkyrie Positive 2" optional="true" supports="ID_HALF_LINEAGE_VALK_P2"/>
+			<select type="Racial Trait" name="Valkyrie Negative 1" optional="true" supports="ID_HALF_LINEAGE_VALK_N1"/>
+			<select type="Racial Trait" name="Valkyrie Negative 2" optional="true" supports="ID_HALF_LINEAGE_VALK_N2"/>
+		</rules>
+	</element>
+	
+		<element name="Creative Type" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK_P1">
+			<supports>ID_HALF_LINEAGE_VALK_P1</supports>
+			<description>
+				<p>You are a part of a society that sees problems as opportunities.</p>
+				<p>+3 Intelligence and +2 Arcana, Proficiency with Artisan Tools</p>
+				<p>Gain the traits: "Invention" and "The Knack"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="intelligence" value="3" />
+				<stat name="arcana:misc" value="2" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_INVENTION" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_KNACK" />
+				<select type="Proficiency" name="Artisan Tool, Valkyrie" supports="Creative Tools" />
+			</rules>
+		</element>
+	
+		<element name="Book worm" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK_P2">
+			<supports>ID_HALF_LINEAGE_VALK_P2</supports>
+			<description>
+				<p>You have a deep love for books and learning.</p>
+				<p>+2 History and +2 Investigation</p>
+				<p>Gain the trait: "Answer Sheet"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="history:misc" value="2" bonus="add" />
+				<stat name="investigation:misc" value="2" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_NERD" />
+			</rules>
+		</element>
+	
+		<element name="Reclusive" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK_N1">
+			<supports>ID_HALF_LINEAGE_VALK_N1</supports>
+			<description>
+				<p>You prefer to spend time with your machines than out in the world.</p>
+				<p>-2 Strength and -2 Perception</p>
+				<p>Gain the trait: "Itch of Inspiration"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="strength" value="-2" />
+				<stat name="perception:misc" value="-2" bonus="add" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_ITCH" />
+			</rules>
+		</element>
+	
+		<element name="Logical" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK_N2">
+			<supports>ID_HALF_LINEAGE_VALK_N2</supports>
+			<description>
+				<p>You approach problems with a methodical and analytical mindset.</p>
+				<p>-1 Insight and -1 Dexterity</p>
+				<p>Gain the trait: "Sweetheart"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="insight:misc" value="-1" bonus="add" />
+				<stat name="dexterity" value="-1" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_VALK_SWEETHEART" />
+			</rules>
+		</element>
+
+	
+
+
+	<element name="Nemerian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA">
+		<supports>Edonian_Mix</supports>
+		<description>
+			<p>One of your parents was a Nemerian.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Nemerian Positive 1" optional="true" supports="ID_HALF_LINEAGE_NEMERA_P1"/>
+			<select type="Racial Trait" name="Nemerian Positive 2" optional="true" supports="ID_HALF_LINEAGE_NEMERA_P2"/>
+			<select type="Racial Trait" name="Nemerian Negative 1" optional="true" supports="ID_HALF_LINEAGE_NEMERA_N1"/>
+			<select type="Racial Trait" name="Nemerian Negative 2" optional="true" supports="ID_HALF_LINEAGE_NEMERA_N2"/>
+		</rules>
+	</element>
+	
+		<element name="BIG BROTHER's little sister" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA_P1">
+			<supports>ID_HALF_LINEAGE_NEMERA_P1</supports>
+			<description>
+				<p>You are a part of the grand force of justice, and you know how to enforce that law.</p>
+				<p>+3 Investication and +3 Persuasion</p>
+				<p>Your vision is monochrome.</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="investigation:misc" value="3" bonus="add" />
+				<stat name="persuasion:misc" value="3" bonus="add" />
+				<grant type="Vision" id="ID_KW_JGC_VISION_NEMEBW" />
+			</rules>
+		</element>
+	
+		<element name="Bad Cop" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA_P2">
+			<supports>ID_HALF_LINEAGE_NEMERA_P2</supports>
+			<description>
+				<p>Sometimes enforcement requires twisting an arm, sometimes that is literal.</p>
+				<p>+2 Strength and +4 Insight</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="strength" value="2" />
+				<stat name="insight:misc" value="4" bonus="add" />
+			</rules>
+		</element>
+	
+		<element name="Teacher's Pet" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA_N1"> <!--Perhaps should also have bonus to pursuasion-->
+			<supports>ID_HALF_LINEAGE_NEMERA_N1</supports>
+			<description>
+				<p>Your adhearance to the law is so strict... it turns other people away...</p>
+				<p>-2 Charisma</p>
+				<p>Gain the trait: "Goody Two Shoes"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<stat name="charisma" value="-2" />
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NEMERA_JUSTICE" />
+			</rules>
+		</element>
+	
+		<element name="Completely legal" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA_N2">
+			<supports>ID_HALF_LINEAGE_NEMERA_N2</supports>
+			<description>
+				<p>You have never hidden anything, and you refuse to change that.</p>
+				<p>Gain the trait: "I'm no criminal"</p>
+			</description>
+			<sheet display="false" />
+			<rules>
+				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NEMERA_PREJUDICE" />
+			</rules>
+		</element>
+	
 	<!--Dev Items-->
 
+	<element name="Nothing" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VOID_ALL">
+		<!--this is a placeholder element for the player so that they can select "Nothing" with no impact to the character-->
+		<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1, ID_HALF_LINEAGE_ALACRITY_FEMALE_P2, ID_HALF_LINEAGE_ALACRITY_FEMALE_N1, ID_HALF_LINEAGE_ALACRITY_FEMALE_N2</supports>
+		<supports>ID_HALF_LINEAGE_ALACRITY_MALE_P1, ID_HALF_LINEAGE_ALACRITY_MALE_P2, ID_HALF_LINEAGE_ALACRITY_MALE_N1, ID_HALF_LINEAGE_ALACRITY_MALE_N2</supports>
+		<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2</supports>
+		<supports>ID_HALF_LINEAGE_BANTH_P1, ID_HALF_LINEAGE_BANTH_P2, ID_HALF_LINEAGE_BANTH_N1, ID_HALF_LINEAGE_BANTH_N2</supports>
+		<supports>ID_HALF_LINEAGE_AVADERE_P1, ID_HALF_LINEAGE_AVADERE_P2, ID_HALF_LINEAGE_AVADERE_N1, ID_HALF_LINEAGE_AVADERE_N2</supports>
+		<supports>ID_HALF_LINEAGE_ZOORE_P1, ID_HALF_LINEAGE_ZOORE_P2, ID_HALF_LINEAGE_ZOORE_N1, ID_HALF_LINEAGE_ZOORE_N2</supports>
+		<supports>ID_HALF_LINEAGE_CASTOR_P1, ID_HALF_LINEAGE_CASTOR_P2, ID_HALF_LINEAGE_CASTOR_N1, ID_HALF_LINEAGE_CASTOR_N2</supports>
+		<supports>ID_HALF_LINEAGE_NOX_P1, ID_HALF_LINEAGE_NOX_P2, ID_HALF_LINEAGE_NOX_N1, ID_HALF_LINEAGE_NOX_N2</supports>
+		<supports>ID_HALF_LINEAGE_VALK_P1, ID_HALF_LINEAGE_VALK_P2, ID_HALF_LINEAGE_VALK_N1, ID_HALF_LINEAGE_VALK_N2</supports>
+		<supports>ID_HALF_LINEAGE_NEMERA_P1, ID_HALF_LINEAGE_NEMERA_P2, ID_HALF_LINEAGE_NEMERA_N1, ID_HALF_LINEAGE_NEMERA_N2</supports>
+		<description>
+			<!--You could put anything here and it doesn't matter-->
+			<p>Nothing to see here.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+	
 	<element name="Voidian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_VOID">
 		<supports>Null</supports>
 		<description>

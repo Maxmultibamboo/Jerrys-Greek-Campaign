@@ -49,10 +49,10 @@
 	-->
 
 	<!-- secret -->
-	<element name="Wive's Tale" type="Language" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_LANGUAGE_WIVES_TALE">
+	<element name="The Chatter" type="Language" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_LANGUAGE_WIVES_TALE">
 		<supports>Secret</supports>
 		<description>
-			<p>This is the ability to tune into a wide network of other Alacrians across the entirety of Eden. Your big copper inlayed ears allow you to listen to a wide network of information, and a copper tattoo on the tongue allows the ability to broadcast speech directly and silently to this feed of information.</p>
+			<p>This is the ability to tune into a wide network of other Alacrians across the entirety of Eden. Your big copper inlayed ears allow you to listen to a wide network of information, and a copper tattoo on the tongue allows the ability to broadcast speech directly to this feed of information.</p>
 		</description>
 		<setters>
 			<set name="secret">true</set>
