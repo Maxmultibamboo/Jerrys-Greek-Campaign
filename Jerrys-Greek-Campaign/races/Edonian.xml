@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="1.00.004">
+		<update version="1.00.005">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V1.00.004</h4>
+			<h4>V1.00.005</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -32,6 +32,7 @@
 			<grant type="Language" id="ID_LANGUAGE_COMMON" />
 			<stat name="innate speed" value="30" bonus="base" />
 			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<select type="feat" name="Edonian Uniqueness" supports="JerrysBless" />
 		</rules>
 		<!-- From the original Naga+ race, this is a placeholder for the racial traits that will be added to the Edonian race. ##
 		<sheet display="false" />
@@ -63,6 +64,15 @@
 				<li>Flask or Tankard</li>
 				<li>Pipe, Smoking</li>
 				<li>2x Wine ration</li>
+			</ul>
+
+			<h4>Abilities</h4>
+			<ul class="unstyled">
+				<li><strong>Banthian Heartiness:</strong> Immunity to effects that affect your constitution, i.e. ability draining effects, curses, hazards.</li>
+				<li><strong>Winaholic:</strong> Inebriated:+2Con, +8HP, +3+Strength to AC when not wearing armor. Sober:-4Con, -4HP, +1 Exhaustion per day. Disadvantage on saves for charm and charm-like spells.</li>
+				<li><strong>Banthian Hospitality:</strong> Banthians are able to heal others with alcohol, tobacco, and other substances equal to 1d6+CHA.</li>
+				<li><strong>Concord Grapes:</strong> Give up to 3 charges of wine item. Each charge heals for 1d6 + your Constitution modifier.</li>
+				<li><strong>Goad Getter:</strong> Target 3 creatures that can hear you within 60 feet, and allow them to use a healing item as a free action, or draw their aggro.</li>
 			</ul>
 
 			<h1>Starting Stats</h1>
@@ -138,15 +148,15 @@
 			<p><b>Bait:</b> Targets must succeed a Charisma saving throw of 10 + your proficiency bonus + your charisma modifier or are forced to target you with all positive and negative effects on their next turn.</p>
 			<p class="indent">
 				<b><i>At Higher Levels.</i></b> At 8th level you gain the ability to instead choose Bait.</p>
-			<p class="indent">At 15th level you gain additional 1/Long Rest.</p>
+			<p class="indent">At 15th level you gain additional 1/Day.</p>
 		</description>
-		<sheet display="true" action="Bonus Action" usage="2/Long Rest">
+		<sheet display="true" action="Bonus Action" usage="2/Day">
 			<description>Target 3 creatures and choose to boon all of them.
 				<b>Boon:</b> Targets may use any healing item as free action.</description>
-			<description level="8" usage="2/Long Rest">Target 3 creatures and choose to boon or bait all of them.
+			<description level="8" usage="2/Day">Target 3 creatures and choose to boon or bait all of them.
 			<b>Boon:</b> Targets may use any healing item as free action.
 			<b>Bait:</b> Targets must succeed a DC {{dc:goading banth}} charisma saving throw or target you with all actions/effects next turn.</description>
-			<description level="15" usage="3/Long Rest">Target 3 creatures and choose to boon or bait all of them.
+			<description level="15" usage="3/Day">Target 3 creatures and choose to boon or bait all of them.
 			<b>Boon:</b> Targets may use any healing item as free action.
 			<b>Bait:</b> Targets must succeed a DC {{dc:goading banth}} charisma saving throw or target you with all actions/effects next turn.</description>
 		</sheet>
@@ -162,14 +172,13 @@
 			<p>Due to being raised in a society of party and revelry, Banthians have a natural dependency for alcohol and its effects.</p>
 			<p><b>When under the effects of alcohol:</b> gain +2 Constitution and +8 Hit Points</p>
 			<p><b>When sober:</b> debuff -4 Constitution and -4 Hit Points, add 1 exhaustion for each day sober.</p>
-			<p><b>Natural Armor:</b> Add 3+Strength modifier to your AC when not wearing armor.</p>
+			<p><b>Natural Armor:</b> Add 3+Strength modifier to your AC when not wearing armor and inebriated.</p>
 		</description>
 		<sheet display="true">
 			<description>
-				<p>Inebriated:+2Con, +8HP.
+				<p>Inebriated:+2Con, +8HP, Without Armor AC: {{ac:drunken stooper:display}}.
 				Sober:-4Con, -4HP, +1 Exhaustion per day. AC: {{ac:calculation}}
-				Disadvantage on saves for charm and charm-like spells.
-			Without Armor AC: {{ac:drunken stooper:display}}</p> <!--Check if the sober AC displays correctly-->
+				Disadvantage on saves for charm and charm-like spells.</p> <!--Check if the sober AC displays correctly-->
 			</description>
 		</sheet>
 		<rules>
@@ -516,7 +525,7 @@
 
 	<element name="Gunshow" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_CASTOR_GUNSHOW">
 		<description>
-			<p>Your strength is to be as feared as a hydraulic press with no safety guard.</p>
+			<p>Your strength is to be as feared as a hydraulic press with no safety guard.</p> <!--IMPTAG Jerry, Re-Write this description-->
 			<p>All of your intimidation rolls may be made with your strength modifier instead of your Charisma modifier.</p>
 		</description>
 		<sheet display="true">
@@ -625,6 +634,7 @@
 		<description>
 			<p>Nocturi dream actively, with a direct connection to the world of dreams, able to contact Nox while asleep regardless of distance. As a result, every long rest in which you do sleep you do not awake until you receive direct physical damage.</p>
 			<p>Physical damage includes: bludgeoning, piercing, slashing, force, fire, cold, lightning, acid, necrotic, radiant, and thunder. This excludes Psychic damage.</p>
+			<p>You must sleep during a long rest to recover HP and spell slots. Because you do not wake, you may not take any actions, attune, change nor ready spells while taking a long rest in which you slept.</p>
 		</description>
 		<sheet display="true">
 			<description>You may not take any actions, attune, change nor ready spells while taking a long rest in which HP and spell slots were recovered. If you rest in this way you cannot be woken up unless you receive direct physical damage.</description>
@@ -789,7 +799,7 @@
 	</element>
 	
 	<!--Alacrian Items-->
-	<element name="Alacrian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY"> <!--IMPTAG Needs Jerry to provide negative traits so KW can bake them-->
+	<element name="Alacrian" type="Sub Race" source="Jerry's Greek Campaign" id="ID_LINEAGE_ALACRITY"> <!--IMPTAG Needs Jerry to provide negative traits so KW can bake them. All withdrawl symptoms are supposed to be faster i.e. 3 days but easier to manage-->
 		<supports>Edonian</supports>
 		<description>
 			<h4>Sexual Dimorphism</h4>
@@ -1057,11 +1067,30 @@
 	<element name="Monochrome" type="Vision" source="Jerry's Greek Campaign" id="ID_KW_JGC_VISION_NEMEBW"> <!--IMPTAG 15 seconds per level?-->
 		<description>
 			<p>There are two sides to the world: right and wrong. You are either with the law or against it, to suggest otherwise is to let the guilty go free.</p>
-			<p>Due to your unique affinity and knowledge of justice; you see the world in black and white.</p>
+			<p>Due to your unique affinity and knowledge of justice; you see the world in black and white. And gain 15s of truesight per level per day, truesight does not allow you to see colors.</p>
 		</description>
-		<sheet display="true">
-			<description>You see in black and white.</description>
+		<sheet display="true" usage="1/Day">
+			<description>You always see in black and white. You have truesight for {{Nemerian:Truesight}}s on activation.</description>
 		</sheet>
+		<rules>
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<stat name="Nemerian:Truesight" value="level" />
+			<!--No multiplcation so has to be repeated 15 times to calculate seconds-->
+			
+		</rules>
 	</element>
 
 	<element name="Goody Two Shoes" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_TRAIT_NEMERA_JUSTICE">
@@ -1574,7 +1603,7 @@
 			<supports>ID_HALF_LINEAGE_ZOORE_N1</supports>
 			<description>
 				<p>You were raised away from cities and don't understand urban ways.</p>
-				<p>-2 Charisma, -1 Intelligence</p>
+				<p>-2 Charisma</p>
 				<p>Gain the trait: "The Forest Doesn't Lie"</p>
 			</description>
 			<sheet display="false" />
@@ -1752,7 +1781,7 @@
 	<element name="Valkyrie" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK">
 		<supports>Edonian_Mix</supports>
 		<description>
-			<p>One of your parents was a Valkyrie. You are a child of inovation and invention.</p>
+			<p>One of your parents was a Valkyrie. You are a child of innovation and invention.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

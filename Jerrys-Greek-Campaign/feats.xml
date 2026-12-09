@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+
+	<info>
+		<update version="1.00.005">
+			<file name="feats.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/feats.xml" />
+		</update>
+	</info>
+
+	<element name="Performative Measurement" type="Feat" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_FEAT_PERFORMATIVE_MEASUREMENT">
+		<supports>JerrysBless</supports>
+		<description>
+			<p>You have a knack for knowing measurements and weights just by looking at them. Roll at advantage (or +5 if you already have advantage) on ability checks to determine the size, viscosity, speed, density, or weight of an object or creature.</p>
+		</description>
+		<sheet display="true">
+			<description>Roll at advantage (or +5 if you already have advantage) on checks to determine any measurement.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -2,7 +2,7 @@
 <index>
 	<info>
 		<name>Jerrys Greeks Campaign</name>
-		<update version="0.352.002">
+		<update version="1.00.005">
 			<file name="Jerrys-Greek-Campaign.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign.index" />
 		</update>
 	</info>
@@ -10,6 +10,7 @@
 		<file name="source.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/source.xml" />
 		<file name="languages.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/languages.xml" />
 		<file name="spells.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/spells.xml" />
+		<file name="feats.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/feats.xml" />
 		
 		<file name="backgrounds.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds.index" />
 		<file name="classes.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/classes.index" />

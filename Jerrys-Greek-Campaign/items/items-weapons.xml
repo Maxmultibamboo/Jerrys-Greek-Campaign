@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.36.001">
+		<update version="1.00.005">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/items/items-weapons.xml" />
 		</update>
 	</info>
@@ -43,7 +43,7 @@
 		<setters>
 			<set name="category">Weapons</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="20">20 lb.</set>
+			<set name="weight" lb="100">100 lb.</set>
 			<set name="slot">onehand</set>
 			<set name="damage" type="bludgeoning">1d6</set>
 			<set name="proficiency">ID_KWJ_JGC_PROFICIENCY_WEAPON_PROFICIENCY_KETTLE_BELL</set>
