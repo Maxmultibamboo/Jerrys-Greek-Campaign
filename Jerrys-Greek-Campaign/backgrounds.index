@@ -2,11 +2,19 @@
 <index>
 	<info>
 		<name>backgrounds</name>
-		<update version="0.352.002">
+		<update version="1.00.000">
 			<file name="backgrounds.index" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds.index" />
 		</update>
 	</info>
 	<files>
+		<file name="background-alacrian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-alacrian.xml" />
+		<file name="background-avian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-avian.xml" />
 		<file name="background-banthian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-banthian.xml" />
+		<file name="background-castorian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-castorian.xml" />
+		<file name="background-jackoftrades.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-jackoftrades.xml" />
+		<file name="background-nemerian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-nemerian.xml" />
+		<file name="background-nocturi.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-nocturi.xml" />
+		<file name="background-valkyrie.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-valkyrie.xml" />
+		<file name="background-zoorian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-zoorian.xml" />
 	</files>
 </index>

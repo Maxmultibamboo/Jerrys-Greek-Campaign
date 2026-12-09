@@ -2,11 +2,47 @@
 <elements>
 
 	<info>
-		<update version="0.352.002">
+		<update version="1.00.000">
 			<file name="background-banthian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-banthian.xml" />
 		</update>
 	</info>
-
+	
+	
+	<element name="Banthian" type="Background" source="Jerry's Greek Campaign" id="ID_KWJ_JGC_BACKGROUND_BANTHIAN">
+		<description>
+			<p>You chose to specialize in the ways of the Banthian people.</p>
+			
+			<ul class="unstyled">
+				<li><strong>Skill Proficiencies:</strong> Something?</li>
+				<li><strong>Tool Proficiencies:</strong> Brewer's Supplies</li>
+				<li><strong>Equipment:</strong> A set of fine clothes, brewer's supplies, and a belt pouch containing 15 gp</li>
+			</ul>
+		</description>
+		
+		<setters>
+			<set name="short">Brewer's Supplies</set>
+		</setters>
+		
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_BREWERS_SUPPLIES" />
+			<select name="Personality Trait" type="List" number="2">
+				<item id="1">ERROR.</item>
+			</select>
+			
+			<select name="Ideal" type="List">
+				<item id="1">ERROR. (Chaotic)</item>
+			</select>
+			
+			<select name="Bond" type="List">
+				<item id="1">ERROR.</item>
+			</select>
+			
+			<select name="Flaw" type="List">
+				<item id="1">ERROR.</item>
+			</select>
+		</rules>
+		
+	</element>
 
 	<!--
 	<element name="Charlatan" type="Background" source="Player’s Handbook" id="ID_BACKGROUND_CHARLATAN">

@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="0.36.000">
+		<update version="1.00.000">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V0.36.000</h4>
+			<h4>V1.00.000</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -1148,13 +1148,13 @@
 	<element name="Mother" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_MOTHER">
 		<sheet display="false" />
 		<rules>
-			<select type="Race Variant" name="Mother" optional="false" supports="Edonian_Mix" />
+			<select type="Racial Trait" name="Mother" optional="false" supports="Edonian_Mix" />
 		</rules>
 	</element>
 	<element name="Father" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_RACIAL_MIX_FATHER">
 		<sheet display="false" />
 		<rules>
-			<select type="Race Variant" name="Father" optional="false" supports="Edonian_Mix" />
+			<select type="Racial Trait" name="Father" optional="false" supports="Edonian_Mix" />
 			<!--When you add number="2", it pops up 2 separate selection dropdowns with the same options, not a single pick 2 dropdown-->
 		</rules>
 	</element>
@@ -1162,7 +1162,7 @@
 	
 	
 	
-	<element name="Alacrian Female" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE">
+	<element name="Alacrian Female" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_FEMALE">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the female trimorph of Alacrians reguardless of your actual gender.</p>
@@ -1235,7 +1235,7 @@
 	
 	
 	
-	<element name="Alacrian Male" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE">
+	<element name="Alacrian Male" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_MALE">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the male trimorph of Alacrians reguardless of your actual gender.</p>
@@ -1307,7 +1307,7 @@
 	
 	
 	
-	<element name="Alacrian Songbird" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD">
+	<element name="Alacrian Songbird" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ALACRITY_SONGBIRD">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was an Alacrian. Never the matter of <i>their</i> dimorph, you have inherited the traits of the songbird trimorph of Alacrians reguardless of your actual gender.</p>
@@ -1376,7 +1376,7 @@
 	
 	
 	
-	<element name="Banthian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH">
+	<element name="Banthian" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_BANTH">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Banthian. Their party-like attitude rubbed off on you.</p>
@@ -1449,7 +1449,7 @@
 	
 	
 	
-	<element name="Avian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE">
+	<element name="Avian" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_AVADERE">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was an Avian. Their dexterous nature and minor pranks defined your childhood.</p>
@@ -1524,7 +1524,7 @@
 
 
 
-	<element name="Zoorian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE">
+	<element name="Zoorian" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_ZOORE">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Zoorian. Nature is a part of your heritage.</p>
@@ -1601,7 +1601,8 @@
 
 
 
-	<element name="Castorian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR">
+
+	<element name="Castorian" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_CASTOR">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Castorian. You are born to rise up against the odds.</p>
@@ -1673,7 +1674,7 @@
 
 
 
-	<element name="Nocturi" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX">
+	<element name="Nocturi" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NOX">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Nocturi. You are an agent, a representative, of darkness itself.</p>
@@ -1748,7 +1749,7 @@
 
 
 
-	<element name="Valkyrie" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK">
+	<element name="Valkyrie" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VALK">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Valkyrie. You are a child of inovation and invention.</p>
@@ -1827,7 +1828,7 @@
 	
 
 
-	<element name="Nemerian" type="Race Variant" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA">
+	<element name="Nemerian" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA">
 		<supports>Edonian_Mix</supports>
 		<description>
 			<p>One of your parents was a Nemerian.</p>
@@ -1845,7 +1846,7 @@
 			<supports>ID_HALF_LINEAGE_NEMERA_P1</supports>
 			<description>
 				<p>You are a part of the grand force of justice, and you know how to enforce that law.</p>
-				<p>+3 Investication and +3 Persuasion</p>
+				<p>+3 Investigation and +3 Persuasion</p>
 				<p>Your vision is monochrome.</p>
 			</description>
 			<sheet display="false" />
@@ -1872,7 +1873,7 @@
 		<element name="Teacher's Pet" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_NEMERA_N1"> <!--Perhaps should also have bonus to pursuasion-->
 			<supports>ID_HALF_LINEAGE_NEMERA_N1</supports>
 			<description>
-				<p>Your adhearance to the law is so strict... it turns other people away...</p>
+				<p>Your adherence to the law is so strict... it turns other people away...</p>
 				<p>-2 Charisma</p>
 				<p>Gain the trait: "Goody Two Shoes"</p>
 			</description>
@@ -1899,16 +1900,7 @@
 
 	<element name="Nothing" type="Racial Trait" source="Jerry's Greek Campaign" id="ID_HALF_LINEAGE_VOID_ALL">
 		<!--this is a placeholder element for the player so that they can select "Nothing" with no impact to the character-->
-		<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1, ID_HALF_LINEAGE_ALACRITY_FEMALE_P2, ID_HALF_LINEAGE_ALACRITY_FEMALE_N1, ID_HALF_LINEAGE_ALACRITY_FEMALE_N2</supports>
-		<supports>ID_HALF_LINEAGE_ALACRITY_MALE_P1, ID_HALF_LINEAGE_ALACRITY_MALE_P2, ID_HALF_LINEAGE_ALACRITY_MALE_N1, ID_HALF_LINEAGE_ALACRITY_MALE_N2</supports>
-		<supports>ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2</supports>
-		<supports>ID_HALF_LINEAGE_BANTH_P1, ID_HALF_LINEAGE_BANTH_P2, ID_HALF_LINEAGE_BANTH_N1, ID_HALF_LINEAGE_BANTH_N2</supports>
-		<supports>ID_HALF_LINEAGE_AVADERE_P1, ID_HALF_LINEAGE_AVADERE_P2, ID_HALF_LINEAGE_AVADERE_N1, ID_HALF_LINEAGE_AVADERE_N2</supports>
-		<supports>ID_HALF_LINEAGE_ZOORE_P1, ID_HALF_LINEAGE_ZOORE_P2, ID_HALF_LINEAGE_ZOORE_N1, ID_HALF_LINEAGE_ZOORE_N2</supports>
-		<supports>ID_HALF_LINEAGE_CASTOR_P1, ID_HALF_LINEAGE_CASTOR_P2, ID_HALF_LINEAGE_CASTOR_N1, ID_HALF_LINEAGE_CASTOR_N2</supports>
-		<supports>ID_HALF_LINEAGE_NOX_P1, ID_HALF_LINEAGE_NOX_P2, ID_HALF_LINEAGE_NOX_N1, ID_HALF_LINEAGE_NOX_N2</supports>
-		<supports>ID_HALF_LINEAGE_VALK_P1, ID_HALF_LINEAGE_VALK_P2, ID_HALF_LINEAGE_VALK_N1, ID_HALF_LINEAGE_VALK_N2</supports>
-		<supports>ID_HALF_LINEAGE_NEMERA_P1, ID_HALF_LINEAGE_NEMERA_P2, ID_HALF_LINEAGE_NEMERA_N1, ID_HALF_LINEAGE_NEMERA_N2</supports>
+		<supports>ID_HALF_LINEAGE_ALACRITY_FEMALE_P1, ID_HALF_LINEAGE_ALACRITY_FEMALE_P2, ID_HALF_LINEAGE_ALACRITY_FEMALE_N1, ID_HALF_LINEAGE_ALACRITY_FEMALE_N2, ID_HALF_LINEAGE_ALACRITY_MALE_P1, ID_HALF_LINEAGE_ALACRITY_MALE_P2, ID_HALF_LINEAGE_ALACRITY_MALE_N1, ID_HALF_LINEAGE_ALACRITY_MALE_N2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_P2, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N1, ID_HALF_LINEAGE_ALACRITY_SONGBIRD_N2, ID_HALF_LINEAGE_BANTH_P1, ID_HALF_LINEAGE_BANTH_P2, ID_HALF_LINEAGE_BANTH_N1, ID_HALF_LINEAGE_BANTH_N2, ID_HALF_LINEAGE_AVADERE_P1, ID_HALF_LINEAGE_AVADERE_P2, ID_HALF_LINEAGE_AVADERE_N1, ID_HALF_LINEAGE_AVADERE_N2, ID_HALF_LINEAGE_ZOORE_P1, ID_HALF_LINEAGE_ZOORE_P2, ID_HALF_LINEAGE_ZOORE_N1, ID_HALF_LINEAGE_ZOORE_N2, ID_HALF_LINEAGE_CASTOR_P1, ID_HALF_LINEAGE_CASTOR_P2, ID_HALF_LINEAGE_CASTOR_N1, ID_HALF_LINEAGE_CASTOR_N2, ID_HALF_LINEAGE_NOX_P1, ID_HALF_LINEAGE_NOX_P2, ID_HALF_LINEAGE_NOX_N1, ID_HALF_LINEAGE_NOX_N2, ID_HALF_LINEAGE_VALK_P1, ID_HALF_LINEAGE_VALK_P2, ID_HALF_LINEAGE_VALK_N1, ID_HALF_LINEAGE_VALK_N2, ID_HALF_LINEAGE_NEMERA_P1, ID_HALF_LINEAGE_NEMERA_P2, ID_HALF_LINEAGE_NEMERA_N1, ID_HALF_LINEAGE_NEMERA_N2</supports>
 		<description>
 			<!--You could put anything here and it doesn't matter-->
 			<p>Nothing to see here.</p>
