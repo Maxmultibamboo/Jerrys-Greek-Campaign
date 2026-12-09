@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="1.00.002">
+		<update version="1.00.004">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V1.00.002</h4>
+			<h4>V1.00.004</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
