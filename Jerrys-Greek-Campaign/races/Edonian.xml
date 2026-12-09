@@ -559,7 +559,7 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SUNBURN" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_NARCOLEPSY" />
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SPITTER" level="3" />
-			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISTS_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 		</rules>
 	</element>
@@ -1716,7 +1716,7 @@
 			<rules>
 				<grant type="Vision" id="ID_KW_JGC_VISION_NOXSIGHT" />
 				<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NOX_SMELL" />
-				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISTS_KIT" />
+				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
 				<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
 			</rules>
 		</element>
