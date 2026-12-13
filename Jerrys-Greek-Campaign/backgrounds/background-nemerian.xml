@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="1.00.000">
+		<update version="1.01.000">
 			<file name="background-nemerian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/backgrounds/background-nemerian.xml" />
 		</update>
 	</info>
@@ -14,30 +14,42 @@
 			
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Something?</li>
-				<li><strong>Tool Proficiencies:</strong> Something?</li>
-				<li><strong>Equipment:</strong> Something?</li>
+				<li><strong>Tool Proficiencies:</strong> Heavy Armor, Medium Armor</li>
+				<li><strong>Weapon Proficiencies:</strong> Simple Melee Weapons, Martial Weapons</li>
+				<li><strong>Equipment:</strong> Common Clothes, a Martial Weapon, a belt pouch containing 5 gp</li>
 			</ul>
 		</description>
 		
 		<setters>
-			<set name="short">Something?</set>
+			<set name="short">Simple Melee Weapons, Martial Weapons, Shields, Heavy Armor, Medium Armor</set>
 		</setters>
 		
 		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_MELEE_WEAPONS" /> <!--BALTAG check if it shouldn't be swapped and only grand proficiency for martial melee and any simple weapon.-->
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			
 			<select name="Personality Trait" type="List" number="2">
 				<item id="1">ERROR.</item>
 			</select>
 			
 			<select name="Ideal" type="List">
-				<item id="1">ERROR. (Chaotic)</item>
+				<item id="1">You think that applications of the law should account for consequences of enforcement. (Lawful Good)</item>
+				<item id="2">The ends always justify the means if it is enforcement. (Lawful Neutral)</item>
+				<item id="3">You think that punishments should be so brutal, the convict will never dare to break the law again. (Lawful Chaotic)</item>
 			</select>
 			
 			<select name="Bond" type="List">
-				<item id="1">ERROR.</item>
+				<item id="1">You feel a stronger connection to Nemera than most, reguardless of not being Nemerian. (Race locked)</item>
+				<item id="2"></item>
 			</select>
 			
 			<select name="Flaw" type="List">
-				<item id="1">ERROR.</item>
+				<item id="1">You dispise all Avians reguardless of their current legality.</item>
+				<item id="2">It gets under your skin when others break the laws of Nemera, even if the local laws are more lenient.</item>
+				<item id="3">If two laws contradict each other, you become conflicted and struggle to do anything.</item>
 			</select>
 		</rules>
 		

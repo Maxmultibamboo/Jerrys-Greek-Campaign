@@ -2,7 +2,7 @@
 <elements>
 
 	<info>
-		<update version="1.00.005">
+		<update version="1.01.000">
 			<file name="Edonian.xml" url="https://raw.githubusercontent.com/Maxmultibamboo/Jerrys-Greek-Campaign/master/Jerrys-Greek-Campaign/races/Edonian.xml" />
 		</update>
 	</info>
@@ -24,7 +24,7 @@
 			<p class="indent"><b><i>Nemera-- </i></b>goddess of justice, rules, and order.</p>
 			<p></p>
 			<!--Because this is still under development, this lets players know which version they are playing-->
-			<h4>V1.00.005</h4>
+			<h4>V1.01.000</h4>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -32,7 +32,7 @@
 			<grant type="Language" id="ID_LANGUAGE_COMMON" />
 			<stat name="innate speed" value="30" bonus="base" />
 			<grant type="Size" id="ID_SIZE_MEDIUM" />
-			<select type="feat" name="Edonian Uniqueness" supports="JerrysBless" />
+			<select type="Feat" name="Edonian Uniqueness" supports="JerrysBless" />
 		</rules>
 		<!-- From the original Naga+ race, this is a placeholder for the racial traits that will be added to the Edonian race. ##
 		<sheet display="false" />
